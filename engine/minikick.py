@@ -455,6 +455,12 @@ class Sound:
         with wave.open(path, "wb") as w:
             w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((a * 32767).astype(np.int16).tobytes())
 
+def ki_label(c, text="KI-generiert"):
+    c.select_font_face("Poppins", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); c.set_font_size(34)
+    w = c.text_extents(text)[4] + 40; h = 58; x = 36; y = H - 36 - h
+    rrect(c, x, y, w, h, 18); c.set_source_rgba(0, 0, 0, 0.45); c.fill()
+    c.set_source_rgba(1, 1, 1, 0.95); c.move_to(x + 20, y + h / 2 + 12); c.show_text(text)
+
 # ------------------------------------------------------------------ render
 def render(total, bg, draw, sound, out, kind="day"):
     sound.write(out + ".wav")
@@ -466,7 +472,7 @@ def render(total, bg, draw, sound, out, kind="day"):
     for n in range(int(total * FPS)):
         t = n / FPS
         c.set_source_surface(bg, 0, 0); c.paint(); sky_twinkle(c, t, kind)
-        draw(c, t); fade(c, t, total)
+        draw(c, t); fade(c, t, total); ki_label(c)
         surf.flush(); ff.stdin.write(bytes(surf.get_data()))
     ff.stdin.close(); ff.wait()
 
