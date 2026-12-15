@@ -54,12 +54,21 @@ LAND = {  # back hill, front hill, ground, tuft
     "snow":  ((0.86, 0.90, 0.97), (0.92, 0.95, 1.00), (0.96, 0.98, 1.00), (0.80, 0.86, 0.95)),
 }
 STARS = [(rng.uniform(0, W), rng.uniform(0, 1150), rng.uniform(2, 5), rng.uniform(0, 6.28)) for _ in range(70)]
+# widescreen (16:9) view of the portrait world
+WW, WH = 1920, 1080
+WS = 0.72                                  # portrait units -> screen pixels
+WY0 = 1870 - WH / WS                       # top of the visible portrait area
+WXL = W / 2 - (WW / WS) / 2                # left edge in portrait units
+WXR = W / 2 + (WW / WS) / 2
+STARS_WIDE = STARS + [(rng.uniform(WXL, 0), rng.uniform(WY0, 1150), rng.uniform(2, 5), rng.uniform(0, 6.28)) for _ in range(65)] \
+                   + [(rng.uniform(W, WXR), rng.uniform(WY0, 1150), rng.uniform(2, 5), rng.uniform(0, 6.28)) for _ in range(65)]
 
-def make_bg(kind, flowers=True, trees=()):
-    s = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); c = cairo.Context(s)
+def make_bg(kind, flowers=True, trees=(), wide=False):
+    x0, x1 = (WXL, WXR) if wide else (0, W)
+    s = cairo.ImageSurface(cairo.FORMAT_ARGB32, int(x1 - x0) + 2, H); c = cairo.Context(s); c.translate(-x0, 0)
     g = cairo.LinearGradient(0, 0, 0, H)
     for o, col in SKY[kind]: g.add_color_stop_rgb(o, *col)
-    c.set_source(g); c.paint()
+    c.set_source(g); c.rectangle(x0, 0, x1 - x0, H); c.fill()
     if kind == "night":
         circle(c, 860, 520, 80, (1, 0.96, 0.78)); c.set_source(g); c.arc(895, 495, 70, 0, 2 * PI); c.fill()
     elif kind in ("day", "snow"):
@@ -68,26 +77,29 @@ def make_bg(kind, flowers=True, trees=()):
     elif kind == "dusk":
         circle(c, 540, 1300, 200, (1, 0.75, 0.45, 0.9))
     back, front, ground, tuft = LAND[kind]
+    if wide:
+        _hill(c, -650, GROUND, 600, 300, back); _hill(c, 1750, GROUND, 600, 280, back)
+        _hill(c, 2000, GROUND, 450, 340, front); _hill(c, -300, GROUND, 520, 260, front)
     _hill(c, 1000, GROUND, 650, 320, back); _hill(c, 300, GROUND, 520, 330, front)
     for (tx, ty, ts) in trees: tree(c, tx, ty, ts, kind)
-    src(c, ground); c.rectangle(0, GROUND - 20, W, H - GROUND + 20); c.fill()
+    src(c, ground); c.rectangle(x0, GROUND - 20, x1 - x0, H - GROUND + 20); c.fill()
     r2 = np.random.default_rng(11)
-    for _ in range(160):
-        x = r2.uniform(0, W); y = r2.uniform(GROUND - 10, H)
+    for _ in range(int(160 * (x1 - x0) / W)):
+        x = r2.uniform(x0, x1); y = r2.uniform(GROUND - 10, H)
         src(c, tuft + (0.8,)); c.set_line_width(5)
         c.move_to(x, y); c.line_to(x - 6, y - 22); c.move_to(x, y); c.line_to(x + 7, y - 20); c.stroke()
     if flowers and kind != "snow":
-        for i in range(25):
-            x = r2.uniform(0, W); y = r2.uniform(GROUND + 60, H - 60)
+        for i in range(int(25 * (x1 - x0) / W)):
+            x = r2.uniform(x0, x1); y = r2.uniform(GROUND + 60, H - 60)
             src(c, [(1, .8, .9), (1, .95, .6), (.8, .9, 1)][i % 3])
             for k in range(5):
                 a = k * 2 * PI / 5; c.arc(x + 10 * math.cos(a), y + 10 * math.sin(a), 7, 0, 6.3); c.fill()
             circle(c, x, y, 6, (1, .75, .3))
     return s
 
-def sky_twinkle(c, t, kind):
+def sky_twinkle(c, t, kind, wide=False):
     if kind != "night": return
-    for (sx, sy, sr, ph) in STARS:
+    for (sx, sy, sr, ph) in (STARS_WIDE if wide else STARS):
         circle(c, sx, sy, sr, (1, 1, 0.9, 0.45 + 0.45 * math.sin(t * 2 + ph)))
 
 def cloud(c, x, y, s, col=(1, 1, 1, 0.95)):
@@ -455,11 +467,11 @@ class Sound:
         with wave.open(path, "wb") as w:
             w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((a * 32767).astype(np.int16).tobytes())
 
-def ki_label(c, text="KI-generiert"):
-    c.select_font_face("Poppins", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); c.set_font_size(34)
-    w = c.text_extents(text)[4] + 40; h = 58; x = 36; y = H - 36 - h
-    rrect(c, x, y, w, h, 18); c.set_source_rgba(0, 0, 0, 0.45); c.fill()
-    c.set_source_rgba(1, 1, 1, 0.95); c.move_to(x + 20, y + h / 2 + 12); c.show_text(text)
+def ki_label(c, text="KI-generiert", screen_h=H, k=1.0):
+    c.select_font_face("Poppins", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); c.set_font_size(34 * k)
+    w = c.text_extents(text)[4] + 40 * k; h = 58 * k; x = 36 * k; y = screen_h - 36 * k - h
+    rrect(c, x, y, w, h, 18 * k); c.set_source_rgba(0, 0, 0, 0.45); c.fill()
+    c.set_source_rgba(1, 1, 1, 0.95); c.move_to(x + 20 * k, y + h / 2 + 12 * k); c.show_text(text)
 
 # ------------------------------------------------------------------ render
 def render(total, bg, draw, sound, out, kind="day"):
@@ -489,3 +501,38 @@ def still(total, bg, draw, times, out, kind="day", scale=0.2):
     x = 0
     for f in frames: strip.paste(f, (x, 0)); x += f.width
     strip.save(out)
+
+
+def render_wide(total, bg_wide, draw, sound, out, kind="day", fps=30, crf=20, label=True, wav=None, extra=None):
+    """Render an episode in 16:9 (1920x1080). bg_wide = make_bg(..., wide=True)."""
+    if wav is None:
+        sound.write(out + ".wav"); wav = out + ".wav"
+    ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgra", "-s", f"{WW}x{WH}",
+                           "-r", str(fps), "-i", "-", "-i", wav, "-c:v", "libx264", "-preset", "veryfast", "-crf", str(crf),
+                           "-pix_fmt", "yuv420p", "-af", "loudnorm=I=-16:TP=-1.5", "-c:a", "aac", "-b:a", "160k",
+                           "-shortest", "-movflags", "+faststart", out], stdin=subprocess.PIPE)
+    surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, WW, WH); c = cairo.Context(surf)
+    for n in range(int(total * fps)):
+        t = n / fps
+        c.save(); c.scale(WS, WS); c.translate(-WXL, -WY0)
+        c.set_source_surface(bg_wide, WXL, 0); c.paint(); sky_twinkle(c, t, kind, wide=True)
+        draw(c, t); c.restore()
+        if extra: extra(c, t)
+        fade(c, t, total)
+        if label: ki_label(c, screen_h=WH, k=0.9)
+        surf.flush(); ff.stdin.write(bytes(surf.get_data()))
+    ff.stdin.close(); ff.wait()
+
+def still_wide(bg_wide, draw, times, out, kind="day", scale=0.25):
+    from PIL import Image
+    frames = []; surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, WW, WH); c = cairo.Context(surf)
+    for t in times:
+        c.save(); c.scale(WS, WS); c.translate(-WXL, -WY0)
+        c.set_source_surface(bg_wide, WXL, 0); c.paint(); sky_twinkle(c, t, kind, wide=True); draw(c, t); c.restore()
+        ki_label(c, screen_h=WH, k=0.9); surf.flush()
+        im = Image.frombuffer("RGBA", (WW, WH), bytes(surf.get_data()), "raw", "BGRA", 0, 1).convert("RGB")
+        frames.append(im.resize((int(WW * scale), int(WH * scale))))
+    cols = 2; rows = (len(frames) + 1) // 2
+    sheet = Image.new("RGB", (frames[0].width * cols, frames[0].height * rows))
+    for i, f in enumerate(frames): sheet.paste(f, ((i % cols) * f.width, (i // cols) * f.height))
+    sheet.save(out)
