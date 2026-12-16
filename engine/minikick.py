@@ -562,11 +562,11 @@ def make_safe_bg(kind, flowers=True, trees=()):
     return s
 
 def ki_label_safe(c, text="KI-generiert"):
-    """KI label at the top, between YouTube's back arrow and the comment icon (where the user marked it)."""
-    c.select_font_face("Poppins", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); c.set_font_size(36)
-    w = c.text_extents(text)[4] + 44; h = 62; x = 425 - w / 2; y = 40
-    rrect(c, x, y, w, h, 20); c.set_source_rgba(0, 0, 0, 0.45); c.fill()
-    c.set_source_rgba(1, 1, 1, 0.95); c.move_to(x + 22, y + h / 2 + 13); c.show_text(text)
+    """Small KI label bottom-right, just under YouTube's music-note button (where the user wants it)."""
+    c.select_font_face("Poppins", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); c.set_font_size(22)
+    w = c.text_extents(text)[4] + 26; h = 36; x = 1020 - w; y = 1876
+    rrect(c, x, y, w, h, 12); c.set_source_rgba(0, 0, 0, 0.45); c.fill()
+    c.set_source_rgba(1, 1, 1, 0.95); c.move_to(x + 13, y + h / 2 + 8); c.show_text(text)
 
 def render_safe(total, bg_safe, draw, sound, out, kind="day", overlay=None):
     sound.write(out + ".wav")
