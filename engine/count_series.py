@@ -7,6 +7,7 @@ sys.path.insert(0, "/home/claude/shorts/engine")
 from minikick import *
 
 TOTAL = 42.0
+SAFE = "--safe" in sys.argv
 START, STEP = 4.0, 2.6          # first object at 4 s, one every 2.6 s
 RECOUNT = START + 10 * STEP + 0.6
 FINAL = RECOUNT + 10 * 0.42 + 0.4
@@ -146,7 +147,7 @@ def make_episode(n):
             elif key == "snowballs": snowball(c, 540, 1090, 60 * k)
             elif key == "stars": star(c, 540, 1080, 64 * k, t, face=True, glow=1.2)
             else: apple(c, 540, 1090, 60 * k)
-        else:
+        elif not SAFE:
             badge(c, 930, 150, 0.62)
         # Maple and Hoot nod along with every number
         nod = sum(hop(t, START + k * STEP + 0.7, START + k * STEP + 1.1, 1, 22) for k in range(10))
@@ -180,13 +181,21 @@ def make_episode(n):
         f = 440 * 2 ** ((SCALE[k] + 12 - 69) / 12); S.add(S.tone(f, 0.6, 6, 0.2), RECOUNT + k * 0.42, 0.22)
     S.chime(FINAL, 1046, 6, 0.08, 0.28)
     for k in range(3): S.boing(FINAL + 0.5 + k * 0.83, 0.15)
+    if SAFE: bg = make_safe_bg(kind, flowers=(key not in ("flowers",)), trees=E["trees"])
     return bg, draw, S, kind, E
+
+def badge_overlay(c, t):
+    if t >= 3.6: badge(c, 905, 330, 0.55)
 
 if __name__ == "__main__":
     n = int(sys.argv[1]); bg, draw, S, kind, E = make_episode(n)
     name = f"/home/claude/shorts/out/count/count{n:02d}_{E['key']}"
     import os; os.makedirs("/home/claude/shorts/out/count", exist_ok=True)
-    if "--still" in sys.argv:
+    if SAFE and "--still" in sys.argv:
+        still_safe(bg, draw, [1.8, 14, 34], name + "_safe_strip.png", kind, overlay=badge_overlay, ui=True, scale=0.3)
+    elif SAFE:
+        render_safe(TOTAL, bg, draw, S, name + "_safe.mp4", kind, overlay=badge_overlay)
+    elif "--still" in sys.argv:
         still(TOTAL, bg, draw, [1.8, 6, 14, 27, 33, 39], name + "_strip.png", kind, 0.15)
     else:
         render(TOTAL, bg, draw, S, name + ".mp4", kind)

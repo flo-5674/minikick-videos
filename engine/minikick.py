@@ -373,7 +373,7 @@ def sparkle_burst(c, x, y, t, start, dur=1.2, n=12, r=160):
 
 def snowflakes(c, t, n=80, seed=5, speed=90, alpha=0.9):
     r_ = np.random.default_rng(seed)
-    xs = r_.uniform(0, W, n); ys = r_.uniform(0, H, n); sz = r_.uniform(4, 11, n); ph = r_.uniform(0, 6.3, n)
+    n = int(n * (WXR - WXL) / W); xs = r_.uniform(WXL, WXR, n); ys = r_.uniform(0, H, n); sz = r_.uniform(4, 11, n); ph = r_.uniform(0, 6.3, n)
     for i in range(n):
         y = (ys[i] + t * speed * (0.6 + sz[i] / 14)) % (H + 40) - 20; x = xs[i] + 25 * math.sin(t * 0.8 + ph[i])
         circle(c, x, y, sz[i], (1, 1, 1, alpha))
@@ -381,10 +381,10 @@ def snowflakes(c, t, n=80, seed=5, speed=90, alpha=0.9):
 def raindrops(c, t, n=110, seed=8, k=1.0):
     if k <= 0: return
     r_ = np.random.default_rng(seed)
-    xs = r_.uniform(0, W, n); ys = r_.uniform(0, H, n)
+    n = int(n * (WXR - WXL) / W); xs = r_.uniform(WXL, WXR, n); ys = r_.uniform(-SAFE_Y / SAFE_S - 60, H, n)
     c.set_line_width(4); c.set_line_cap(cairo.LINE_CAP_ROUND)
     for i in range(n):
-        y = (ys[i] + t * 1100) % (H + 60) - 30
+        y = (ys[i] + t * 1100) % (H + 120) - 90
         src(c, (0.85, 0.92, 1.0, 0.7 * k)); c.move_to(xs[i], y); c.line_to(xs[i] - 6, y + 34); c.stroke()
 
 def fade(c, t, total, inn=0.6, out=1.0):
@@ -536,3 +536,65 @@ def still_wide(bg_wide, draw, times, out, kind="day", scale=0.25):
     sheet = Image.new("RGB", (frames[0].width * cols, frames[0].height * rows))
     for i, f in enumerate(frames): sheet.paste(f, ((i % cols) * f.width, (i // cols) * f.height))
     sheet.save(out)
+
+
+# ------------------------------------------------------------------ Shorts-safe layout
+# YouTube Shorts covers roughly: top ~240 px (icons), right ~150 px from y~1350 (buttons),
+# bottom ~480 px (channel name, title). The world is scaled into the free area.
+SAFE_S = 0.77
+SAFE_X = (W - W * SAFE_S) / 2      # centre horizontally
+SAFE_Y = 30
+
+def make_safe_bg(kind, flowers=True, trees=()):
+    """Full-size portrait background with the world scaled into the safe area."""
+    bw = make_bg(kind, flowers=flowers, trees=trees, wide=True)
+    s = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); c = cairo.Context(s)
+    src(c, SKY[kind][0][1]); c.paint()
+    c.save(); c.translate(SAFE_X, SAFE_Y); c.scale(SAFE_S, SAFE_S); c.set_source_surface(bw, WXL, 0); c.paint(); c.restore()
+    # extend the ground below the scaled world
+    yb = SAFE_Y + H * SAFE_S - 2
+    src(c, LAND[kind][2]); c.rectangle(0, yb, W, H - yb); c.fill()
+    r2 = np.random.default_rng(21)
+    for _ in range(90):
+        x = r2.uniform(0, W); y = r2.uniform(yb, H)
+        src(c, LAND[kind][3] + (0.8,)); c.set_line_width(4)
+        c.move_to(x, y); c.line_to(x - 5, y - 18); c.move_to(x, y); c.line_to(x + 6, y - 16); c.stroke()
+    return s
+
+def ki_label_safe(c):
+    """KI label top-left, below the YouTube back arrow."""
+    c.save(); c.translate(0, -(H - 370)); ki_label(c, k=0.85); c.restore()
+
+def render_safe(total, bg_safe, draw, sound, out, kind="day", overlay=None):
+    sound.write(out + ".wav")
+    ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgra", "-s", f"{W}x{H}",
+                           "-r", str(FPS), "-i", "-", "-i", out + ".wav", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
+                           "-pix_fmt", "yuv420p", "-af", "loudnorm=I=-16:TP=-2,alimiter=limit=0.8:level=false", "-c:a", "aac", "-b:a", "160k",
+                           "-shortest", "-movflags", "+faststart", out], stdin=subprocess.PIPE)
+    surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); c = cairo.Context(surf)
+    for n in range(int(total * FPS)):
+        t = n / FPS
+        c.set_source_surface(bg_safe, 0, 0); c.paint()
+        c.save(); c.translate(SAFE_X, SAFE_Y); c.scale(SAFE_S, SAFE_S); sky_twinkle(c, t, kind, wide=True); draw(c, t); c.restore()
+        if overlay: overlay(c, t)
+        fade(c, t, total); ki_label_safe(c)
+        surf.flush(); ff.stdin.write(bytes(surf.get_data()))
+    ff.stdin.close(); ff.wait()
+
+def still_safe(bg_safe, draw, times, out, kind="day", overlay=None, scale=0.25, ui=False):
+    from PIL import Image, ImageDraw
+    frames = []; surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); c = cairo.Context(surf)
+    for t in times:
+        c.set_source_surface(bg_safe, 0, 0); c.paint()
+        c.save(); c.translate(SAFE_X, SAFE_Y); c.scale(SAFE_S, SAFE_S); sky_twinkle(c, t, kind, wide=True); draw(c, t); c.restore()
+        if overlay: overlay(c, t)
+        ki_label_safe(c); surf.flush()
+        im = Image.frombuffer("RGBA", (W, H), bytes(surf.get_data()), "raw", "BGRA", 0, 1).convert("RGB")
+        if ui:   # mark the areas YouTube covers
+            d = ImageDraw.Draw(im, "RGBA")
+            d.rectangle((0, 0, W, 240), fill=(255, 0, 0, 60)); d.rectangle((W - 150, 1350, W, H), fill=(255, 0, 0, 60))
+            d.rectangle((0, H - 480, W, H), fill=(255, 0, 0, 60))
+        frames.append(im.resize((int(W * scale), int(H * scale))))
+    strip = Image.new("RGB", (sum(f.width for f in frames), frames[0].height)); x = 0
+    for f in frames: strip.paste(f, (x, 0)); x += f.width
+    strip.save(out)

@@ -16,7 +16,7 @@ def draw(c, t):
     if clear > 0:
         gl = cairo.RadialGradient(880, 420, 10, 880, 420, 260); gl.add_color_stop_rgba(0, 1, 0.95, 0.6, 0.8 * clear); gl.add_color_stop_rgba(1, 1, 0.95, 0.6, 0)
         c.set_source(gl); c.arc(880, 420, 260, 0, 2 * PI); c.fill(); circle(c, 880, 420, 90, (1, 0.9, 0.4, clear))
-        c.set_source_rgba(0.6, 0.82, 1.0, 0.35 * clear); c.rectangle(0, 0, W, GROUND - 300); c.fill()
+        c.set_source_rgba(0.6, 0.82, 1.0, 0.35 * clear); c.rectangle(WXL, 0, WXR - WXL, GROUND - 300); c.fill()
     rainbow(c, 540, 1380, 620, seg(t, 23, 26))
     dark = seg(t, 3, 4.5) * (1 - clear)
     for i, (x0, y0, s) in enumerate([(150, 330, 1.3), (520, 260, 1.6), (900, 360, 1.3), (330, 520, 1.0), (760, 560, 1.1)]):
