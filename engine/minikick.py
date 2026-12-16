@@ -519,7 +519,7 @@ def render_wide(total, bg_wide, draw, sound, out, kind="day", fps=30, crf=20, la
         draw(c, t); c.restore()
         if extra: extra(c, t)
         fade(c, t, total)
-        if label: ki_label(c, screen_h=WH, k=0.9)
+        if label: ki_label_wide(c)
         surf.flush(); ff.stdin.write(bytes(surf.get_data()))
     ff.stdin.close(); ff.wait()
 
@@ -561,12 +561,21 @@ def make_safe_bg(kind, flowers=True, trees=()):
         c.move_to(x, y); c.line_to(x - 5, y - 18); c.move_to(x, y); c.line_to(x + 6, y - 16); c.stroke()
     return s
 
+def ki_label_wide(c, text="KI-generiert"):
+    """16:9 version: bottom-right corner, no background."""
+    c.select_font_face("Poppins", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); c.set_font_size(26)
+    e = c.text_extents(text); x = WW - 30 - e[4] - e[0]; y = WH - 26
+    c.move_to(x, y); c.text_path(text)
+    c.set_source_rgba(0, 0, 0, 0.45); c.set_line_width(3.5); c.set_line_join(cairo.LINE_JOIN_ROUND); c.stroke_preserve()
+    c.set_source_rgba(1, 1, 1, 0.95); c.fill()
+
 def ki_label_safe(c, text="KI-generiert"):
-    """Small KI label bottom-right, just under YouTube's music-note button (where the user wants it)."""
-    c.select_font_face("Poppins", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); c.set_font_size(22)
-    w = c.text_extents(text)[4] + 26; h = 36; x = 1020 - w; y = 1876
-    rrect(c, x, y, w, h, 12); c.set_source_rgba(0, 0, 0, 0.45); c.fill()
-    c.set_source_rgba(1, 1, 1, 0.95); c.move_to(x + 13, y + h / 2 + 8); c.show_text(text)
+    """Small KI label in the bottom-right corner, no background box (thin outline keeps it readable)."""
+    c.select_font_face("Poppins", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); c.set_font_size(24)
+    e = c.text_extents(text); x = 1048 - e[4] - e[0]; y = 1902
+    c.move_to(x, y); c.text_path(text)
+    c.set_source_rgba(0, 0, 0, 0.45); c.set_line_width(3.5); c.set_line_join(cairo.LINE_JOIN_ROUND); c.stroke_preserve()
+    c.set_source_rgba(1, 1, 1, 0.95); c.fill()
 
 def render_safe(total, bg_safe, draw, sound, out, kind="day", overlay=None):
     sound.write(out + ".wav")

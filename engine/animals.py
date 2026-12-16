@@ -95,3 +95,108 @@ def rumble(d=1.6):
 
 def giggle(S, at, base=900, gain=0.15):
     for k in range(5): S.add(S.tone(base + (k % 2) * 120, 0.12, 20, 0.2), at + k * 0.13, gain)
+
+# ------------------------------------------------------------------ Pip the chameleon
+def chameleon(c, x, y, s, t, col=(0.40, 0.78, 0.35), mood="happy", blink=None, flip=False, rainbow=0.0, look=0.0):
+    """(x, y) = feet. col = body colour (camouflage). rainbow>0 cycles through colours."""
+    if blink is None: blink = ((t + 0.3) % 3.2) < 0.13
+    if rainbow > 0:
+        cols = [(0.95, 0.3, 0.3), (1, 0.6, 0.2), (1, 0.88, 0.25), (0.35, 0.78, 0.35), (0.3, 0.6, 0.95), (0.65, 0.4, 0.9)]
+        col = cols[int(t * 10) % 6]
+    dk = tuple(v * 0.75 for v in col)
+    c.save(); c.translate(x, y); c.scale(-s if flip else s, s)
+    # curled tail
+    src(c, col); c.set_line_width(26); c.set_line_cap(cairo.LINE_CAP_ROUND)
+    c.move_to(-60, -60); c.curve_to(-130, -50, -150, -120, -110, -140); c.stroke()
+    c.set_line_width(18); c.arc(-108, -120, 20, -PI / 2, 1.2 * PI); c.stroke()
+    # legs
+    src(c, dk)
+    for lx in (-40, 30): c.rectangle(lx, -30, 16, 30); c.fill(); ellipse(c, lx + 8, 0, 16, 7); c.fill()
+    # body + belly stripe + crest
+    src(c, col); ellipse(c, 0, -65, 80, 48); c.fill()
+    src(c, dk)
+    for k in range(5): circle(c, -50 + k * 24, -110 + abs(k - 2) * 4, 11, dk)
+    c.set_source_rgba(1, 1, 1, 0.25); ellipse(c, 0, -45, 55, 16); c.fill()
+    # head
+    src(c, col); c.move_to(55, -100); c.curve_to(110, -125, 150, -90, 140, -60); c.curve_to(120, -35, 70, -35, 55, -45); c.close_path(); c.fill()
+    # turret eye
+    circle(c, 100, -98, 26, dk); circle(c, 100, -98, 20, (1, 1, 1))
+    if blink: src(c, DARK); c.set_line_width(5); c.move_to(85, -98); c.line_to(115, -98); c.stroke()
+    elif mood == "happy2": src(c, DARK); c.set_line_width(5); c.arc(100, -92, 11, 1.2 * PI, 1.8 * PI); c.stroke()
+    else: circle(c, 100 + look * 7, -98, 9 if mood != "surprised" else 12, DARK); circle(c, 103 + look * 7, -102, 3, (1, 1, 1))
+    src(c, DARK); c.set_line_width(4)
+    if mood == "sad": c.arc(125, -45, 12, 1.2 * PI, 1.8 * PI)
+    else: c.arc(118, -62, 16, 0.2, PI - 0.6)
+    c.stroke()
+    circle(c, 96, -62, 8, (1, 0.5, 0.55, 0.5))
+    c.restore()
+
+def mushroom(c, x, y, s=1.0):
+    c.save(); c.translate(x, y); c.scale(s, s)
+    src(c, (0.98, 0.94, 0.85)); rrect(c, -45, -150, 90, 150, 30); c.fill()
+    src(c, (0.88, 0.18, 0.20)); c.move_to(-170, -140); c.curve_to(-160, -330, 160, -330, 170, -140); c.close_path(); c.fill()
+    for dx, dy, r in [(-90, -200, 22), (0, -250, 26), (85, -195, 20), (-30, -170, 14), (50, -160, 12)]: circle(c, dx, dy, r, (1, 1, 1))
+    c.restore()
+
+def sunflower(c, x, y, s=1.0):
+    c.save(); c.translate(x, y); c.scale(s, s)
+    src(c, (0.30, 0.60, 0.25)); c.set_line_width(16); c.move_to(0, 0); c.line_to(0, -300); c.stroke()
+    src(c, (0.35, 0.68, 0.30)); ellipse(c, 40, -140, 45, 18); c.fill(); ellipse(c, -40, -200, 45, 18); c.fill()
+    for k in range(14):
+        a = k * 2 * PI / 14; c.save(); c.translate(0, -390); c.rotate(a); src(c, (1, 0.83, 0.15)); ellipse(c, 0, -110, 34, 62); c.fill(); c.restore()
+    circle(c, 0, -390, 95, (1, 0.86, 0.20))
+    c.restore()
+
+# ------------------------------------------------------------------ pond
+def fly(c, x, y, s, t):
+    c.save(); c.translate(x, y); c.scale(s, s)
+    w = 0.6 + 0.4 * math.sin(t * 90)
+    c.set_source_rgba(0.85, 0.95, 1, 0.75); ellipse(c, -14, -20 * w, 16, 24 * w); c.fill(); ellipse(c, 14, -20 * w, 16, 24 * w); c.fill()
+    src(c, (0.18, 0.18, 0.22)); ellipse(c, 0, 0, 20, 15); c.fill()
+    circle(c, 12, -6, 7, (0.85, 0.2, 0.2)); circle(c, 14, -8, 2.5, (1, 1, 1))
+    c.restore()
+
+def lily_pad(c, x, y, s=1.0, flower=False):
+    c.save(); c.translate(x, y); c.scale(s, s * 0.45)
+    src(c, (0.25, 0.62, 0.30)); c.move_to(0, 0); c.arc(0, 0, 110, 0.25, 2 * PI - 0.05); c.close_path(); c.fill()
+    src(c, (0.32, 0.72, 0.36)); c.set_line_width(6)
+    for a in (0.9, 2.0, 3.1, 4.2, 5.3): c.move_to(0, 0); c.line_to(95 * math.cos(a), 95 * math.sin(a)); c.stroke()
+    c.restore()
+    if flower:
+        for k in range(8):
+            a = k * PI / 4; src(c, (1, 0.7, 0.8)); ellipse(c, x + 30 * math.cos(a) * s, y - 20 * s + 12 * math.sin(a) * s, 20 * s, 12 * s); c.fill()
+        circle(c, x, y - 20 * s, 12 * s, (1, 0.85, 0.3))
+
+def make_pond_bg():
+    """Day meadow with a large pond in the foreground (portrait world units)."""
+    s = make_bg("day", flowers=False, wide=True)
+    c = cairo.Context(s); c.translate(-WXL, 0)
+    src(c, (0.30, 0.62, 0.85)); ellipse(c, 540, 1660, 900, 230); c.fill()
+    src(c, (0.40, 0.72, 0.92)); ellipse(c, 540, 1640, 820, 190); c.fill()
+    src(c, (0.55, 0.82, 0.97, 0.6)); ellipse(c, 300, 1600, 160, 22); c.fill(); ellipse(c, 800, 1700, 120, 18); c.fill()
+    for rx in (-200, 1250, 1320):   # reeds
+        src(c, (0.30, 0.55, 0.25)); c.set_line_width(10)
+        for k in range(4): c.move_to(rx + k * 18, 1560); c.line_to(rx + k * 18 + 10, 1300 - k * 20); c.stroke()
+        src(c, (0.50, 0.32, 0.18)); ellipse(c, rx + 28, 1330, 12, 45); c.fill()
+    return s
+
+def tongue(c, x0, y0, x1, y1, w=12):
+    src(c, (0.95, 0.45, 0.55)); c.set_line_width(w); c.set_line_cap(cairo.LINE_CAP_ROUND)
+    c.move_to(x0, y0); c.line_to(x1, y1); c.stroke(); circle(c, x1, y1, w * 1.1, (0.95, 0.45, 0.55))
+
+def buzz(d):
+    x = np.arange(int(SR * d)) / SR; f = 210 + 25 * np.sin(2 * PI * 3 * x)
+    s = _harm(f, x, 12, 0.7) * (0.75 + 0.25 * np.sin(2 * PI * 7 * x))
+    env = np.minimum(1, x / 0.05) * np.minimum(1, (d - x) / 0.1)
+    return (s * env / np.abs(s).max()).astype(np.float32)
+
+def splash():
+    n = int(SR * 0.9); x = np.arange(n) / SR
+    nz = np.random.default_rng(5).normal(0, 1, n); nz = nz - np.convolve(nz, np.ones(8) / 8, "same")
+    s = nz * np.exp(-x * 6) + 0.8 * np.sin(2 * PI * (300 - 200 * x) * x) * np.exp(-x * 8)
+    return (s / np.abs(s).max()).astype(np.float32)
+
+def sneeze_big(S, at):
+    S.add(S.tone(600, 0.5, 3, 0.2) * np.linspace(0.2, 1, int(SR * 0.5)), at, 0.12)
+    m = int(SR * 0.35); nz = np.random.default_rng(9).normal(0, 1, m).astype(np.float32) * np.exp(-np.arange(m) / SR * 10)
+    S.add(nz, at + 0.55, 0.45)
