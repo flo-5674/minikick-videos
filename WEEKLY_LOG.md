@@ -4,3 +4,13 @@
 - Ausgangslage: Kanal seit ca. 1 Woche online, noch keine belastbaren Zahlen.
 - Mix: 2× Busch (neu: Schaf/Schwein/Küken im Schnee; Hund/Ente/Frosch), Pip #2 (Winter-Kugeln), Geschichte 'Der Keksdieb' (Heiligabend), Zählen #3/#4/#6 tagsüber, Zählen #5 Glühwürmchen in Dämmerung (So-Abend), Maschine #2 (Weihnachtsmaschine, So 20.12.), Zusammenschnitt Sa 26.12.
 - Bewusst nur 8 Shorts + 1 langes Video: Qualität vor Menge, Formate gleichmäßig testen.
+- Eingeplant (Metricool):
+  - So 20.12. 10:14 The Christmas Machine (Maschine #2)
+  - Mo 21.12. 10:09 Count #3 Snowballs · 14:57 Busch #2 (Schnee: Schaf/Schwein/Küken)
+  - Di 22.12. 10:16 Pip #2 (Weihnachtskugeln) · 15:04 Count #4 Balloons
+  - Mi 23.12. 09:58 Busch #3 (Hund/Ente/Frosch)
+  - Do 24.12. 10:12 The Cookie Thief (ep09)
+  - Fr 25.12. 10:07 Count #6 Flowers
+  - Sa 26.12. 09:00 Wochenzusammenschnitt 2 (16:9, 2:22 min: Busch 1–3, Pip 1–2, Keksdieb)
+  - So 27.12. 18:31 Count #5 Fireflies (Dämmerung)
+- Automatische Läufe: So 27.12. 20:43 (plant KW 53) und So 3.1. 20:43 (plant KW 1/2027).
