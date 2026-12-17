@@ -1,0 +1,81 @@
+# Minikick – Regelbuch für die wöchentlichen Läufe
+
+Dieses Dokument ist die einzige Gedächtnisquelle für automatische Läufe. Florian (Kanalinhaber, schreibt Deutsch)
+hat am 17.12.2026 erlaubt, dass Claude den Kanal **ohne Einzelfreigabe** führt – **immer nur eine Woche im Voraus**,
+nach Auswertung der Vorwoche. Diese Regeln gelten strikt.
+
+## 1. Kanal
+- YouTube **Minikick**, Handle **@MinikickStories**, Kanal-ID UCOzteKV_TMuJBZQq8o0MC1w. Titel/Texte **Englisch**.
+- Zielgruppe Kinder 5–9 (Formate gern auch für 3–9 verständlich).
+- Figuren: **Maple** (Fuchs, `fox`), **Hoot** (Eule, `owl`), **Pip** (Chamäleon, `chameleon`), **Fips** (Frosch, `frog`),
+  der kleine Stern (`star`). Weitere Tiere: cow, duck, sheep, pig, chick, dog (animals.py / animals2.py).
+
+## 2. Unverrückbare Regeln
+1. **Keine Sprache, kein Text zum Lesen**, keine KI-Stimmen. Nur Musik, Geräusche, Symbole (?, !, Herzen, Zahlen).
+2. **„KI-generiert“** unten rechts, ohne Hintergrund (passiert automatisch in `render_safe` / `render_wide`).
+3. **Shorts-sicheres Layout**: immer `make_safe_bg` + `render_safe` (nichts in YouTube-UI-Zonen). Sonderformate
+   (Maschine) haben eigenen Renderer mit `ki_label_safe`.
+4. Metricool youtubeData: `madeForKids: true`, `isAiGeneratedContent: false`, `privacy: public`, `type: short`
+   (Zusammenschnitt `type: video`). Kategorie FILM_ANIMATION, Lern-Formate EDUCATION.
+5. **Höchstens 2 Shorts pro Tag.** Zeiten krumm/variiert: **ca. 10 Uhr (9:50–10:20)** und **ca. 15 Uhr (14:45–15:15)**.
+   Nie zwei Mal dieselbe Minute in einer Woche.
+6. **Tageszeit passend**: um 10 und 15 Uhr nur Videos, die **tagsüber** spielen (KIND day/snow/rain).
+   Nacht-/Dämmerungsvideos nur **Sonntagabend ca. 18:15–18:45** (Dämmerung bevorzugt, `--dusk`).
+7. **Samstag 9:00** langer 16:9-Wochenzusammenschnitt (`type: video`) der Geschichten/Rätsel der Woche
+   (keine Zählvideos, keine Maschine, kein Teich-Format). Werkzeug: `compile_week2.py`.
+8. **Jede Folge eine eigene Geschichte** – keine 1:1-Kopien. Varianten = andere Tiere/Farben/Orte/Jahreszeit/Pointe.
+9. **Nichts löschen**, keine bereits veröffentlichten Videos anfassen, Kanal-Einstellungen nicht ändern.
+   Keine Higgsfield-Generierung. Keine fremde Musik – nur eigene Melodien oder traditionelle, gemeinfreie Lieder.
+10. Nur **eine Woche** einplanen (Montag bis Sonntag der laufenden Woche). Nie mehrere Wochen auf Vorrat.
+
+## 3. Formate und Werkzeuge (engine/)
+| Format | Skript | Neue Folge machen |
+|---|---|---|
+| Wer ist im Busch? | `bush_gen.py <key>` | Eintrag in `EPISODES` (kind, r1, r2, tiny, melody, finale, out). Tiere in `CAST`/`TINY`, neue Tiere in animals2.py |
+| Wo ist Pip? | `pip01_hide.py`, `pip02_winter.py` | Kopie anpassen: `ROUNDS` (Farbe + Versteck), KIND, Melodie, Ausgabepfad |
+| Fips (Teich) | `frog01_fly.py` | neue Geschichte am Teich (eigener Hintergrund, siehe `__main__`) |
+| Die Maschine | `perfect_machine.py`, `machine02_xmas.py` | Kettenreaktion; Ziel/Belohnung, Melodie (12 Dominos), Deko variieren |
+| Maple & Hoot Geschichten | `ep01…ep09_*.py` | 25–32 s, Hook in den ersten 2 s, Problem → Wendung → Pointe → Herzen |
+| Zählen mit Maple | `count_series.py <n> --safe [--dusk]` | Folgen 1–6 vorhanden; neue Objekte in `EPISODES` ergänzen |
+
+Struktur jedes Shorts (Florians Notizen): **Hook in den ersten Sekunden → Steigerung → Höhepunkt mit Witz → Loop**,
+Dreieck aus Schnitt/Witz/Musik rund ums Storytelling. Länge 17–30 s.
+
+## 4. Umgebung einrichten (frischer Lauf)
+```bash
+git clone https://github.com/flo-5674/minikick-videos.git /home/claude/minikick-videos
+mkdir -p /home/claude/shorts/out/week /root/.fonts
+ln -sfn /home/claude/minikick-videos/engine /home/claude/shorts/engine
+cp /home/claude/minikick-videos/fonts/*.ttf /root/.fonts/ && fc-cache -f
+pip install --break-system-packages cairocffi numpy pillow   # ffmpeg muss vorhanden sein
+```
+Skripte erwarten `/home/claude/shorts/engine` und schreiben nach `/home/claude/shorts/out/...`.
+
+## 5. Qualitätsprüfung vor dem Einplanen (Pflicht)
+1. Standbilder ansehen (`--still`, `still_safe(..., ui=True)` zeigt die YouTube-Zonen): nichts verdeckt, Figuren nicht
+   abgeschnitten/überlappend, keine schwebenden Teile, Blickrichtungen stimmen, Tiere laufen vorwärts.
+2. Mindestens 4 Frames aus dem fertigen MP4 (`ffmpeg -ss T -i f.mp4 -frames:v 1`) ansehen.
+3. Ton: `ffmpeg -af volumedetect` → mean ca. −18…−21 dB, max ≤ −0,3 dB.
+4. Dauer 17–32 s (Shorts), Format 1080×1920.
+5. Lieber eine Folge weniger als eine schlechte.
+
+## 6. Hosting und Einplanen
+- MP4 nach `videos/<KW>/Name.mp4` committen (git user „Minikick“), `git -c push.negotiate=true push origin main`.
+- URL: `https://raw.githubusercontent.com/flo-5674/minikick-videos/main/videos/<KW>/Name.mp4` (vorher mit curl auf 200 prüfen).
+- Metricool: blogId **8905980**, Zeitzone **Europe/Berlin**, `providers: [{"network":"youtube"}]`, autoPublish true.
+  Zählvideos: `videoCoverMilliseconds: 1800`. Titel enden auf ` #shorts`. Text: 1–2 Sätze + 5–6 Hashtags.
+- Nach `updateScheduledPost` ändert sich die id, die uuid bleibt.
+- Geparkte Entwürfe (draft:true) gibt es evtl. noch – nicht löschen.
+
+## 7. Wöchentliche Auswertung (montags, vor dem Planen)
+1. Metricool-Analytics für YouTube der letzten 7–14 Tage holen (Aufrufe, Wiedergabezeit/Ø-Wiedergabedauer,
+   Abos, Likes pro Video). Erst `getAnalyticsAvailableMetrics`, dann `getAnalyticsDataByMetrics`.
+2. Nach Format gruppieren (Busch, Pip, Fips, Maschine, Geschichte, Zählen, Zusammenschnitt) und vergleichen.
+3. Entscheidung: Formate mit überdurchschnittlichen Aufrufen/Wiedergabedauer bekommen mehr Plätze, schwache weniger
+   (aber jedes Format min. 1× pro 2 Wochen testen, solange Daten dünn sind). Neue Ideen max. 1–2 pro Woche testen.
+4. Ergebnis + Begründung in `WEEKLY_LOG.md` anhängen (Datum, Zahlen, Entscheidung, eingeplante Liste).
+5. Zum Schluss Florian eine kurze **deutsche** Zusammenfassung schicken (was lief gut/schlecht, was eingeplant ist).
+
+## 8. Jahreszeit
+Dezember/Januar: Winter-Optik (KIND "snow", Maple mit Schal) ist gern gesehen. Weihnachten vorbei → ab 27.12. keine
+Weihnachtsdeko mehr, Winter/Schnee ist ok. Silvester ohne Feuerwerkslärm (Kinder/Tiere).
