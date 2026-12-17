@@ -123,6 +123,7 @@ def nest(c, x, y, s=1.0):
 # ------------------------------------------------------------------ characters
 ORANGE = (0.96, 0.52, 0.18); WHITE = (1, 0.98, 0.95); DARK = (0.18, 0.12, 0.12)
 
+EYE_DY = 0.0   # >0 moves pupils down, <0 up (e.g. camera above eye level)
 def _eyes(c, ex, ey, er, mood, blink, look=0.0):
     for sx in (-1, 1):
         x = sx * ex + look * er * 0.5
@@ -134,8 +135,9 @@ def _eyes(c, ex, ey, er, mood, blink, look=0.0):
             c.arc(x, ey + er * 0.4, er * 0.9, 1.2 * PI, 1.8 * PI); c.stroke()
         else:
             k = 1.25 if mood == "surprised" else 1.0
-            src(c, DARK); ellipse(c, x, ey, er * k, er * 1.25 * k); c.fill()
-            circle(c, x + er * 0.35, ey - er * 0.4, er * 0.38, (1, 1, 1))
+            py = ey + EYE_DY * er
+            src(c, DARK); ellipse(c, x, py, er * k, er * 1.25 * k); c.fill()
+            circle(c, x + er * 0.35, py - er * 0.4, er * 0.38, (1, 1, 1))
         if mood == "sad":
             c.set_source_rgb(*DARK); c.set_line_width(er * 0.35)
             c.move_to(x - sx * er * 0.9, ey - er * 2.9); c.line_to(x + sx * er * 1.2, ey - er * 2.2); c.stroke()
@@ -153,12 +155,14 @@ def _mouth(c, x, y, r, mood):
     else:
         c.arc(x - r * 0.9, y, r * 0.9, 0.2, PI - 0.4); c.stroke(); c.arc(x + r * 0.9, y, r * 0.9, 0.4, PI - 0.2); c.stroke()
 
-def fox(c, x, y, s, t, mood="happy", blink=None, wag=None, look=0.0, flip=False, scarf=False):
+def fox(c, x, y, s, t, mood="happy", blink=None, wag=None, look=0.0, flip=False, scarf=False, tail=True):
     if blink is None: blink = (t % 3.3) < 0.12
     if wag is None: wag = 0.25 * math.sin(t * 4)
     c.save(); c.translate(x, y); c.scale(-s if flip else s, s)
     c.save(); c.translate(70, -40); c.rotate(-0.6 + wag)
-    src(c, ORANGE); ellipse(c, 60, 0, 75, 34); c.fill(); src(c, WHITE); ellipse(c, 118, 0, 26, 22); c.fill(); c.restore()
+    if tail:
+        src(c, ORANGE); ellipse(c, 60, 0, 75, 34); c.fill(); src(c, WHITE); ellipse(c, 118, 0, 26, 22); c.fill()
+    c.restore()
     src(c, ORANGE); ellipse(c, 0, -60, 70, 75); c.fill(); src(c, WHITE); ellipse(c, 0, -45, 40, 52); c.fill()
     src(c, DARK); ellipse(c, -32, 8, 22, 12); c.fill(); ellipse(c, 32, 8, 22, 12); c.fill()
     if scarf:

@@ -80,7 +80,7 @@ EPISODES = {
 }
 
 def make_episode(n):
-    E = EPISODES[n]; key = E["key"]; kind = E["kind"]; slots = E["slots"]; NUMY = E["num_y"]
+    E = EPISODES[n]; key = E["key"]; kind = ("dusk" if "--dusk" in sys.argv else E["kind"]); slots = E["slots"]; NUMY = E["num_y"]
     bg = make_bg(kind, trees=E["trees"], flowers=(key not in ("flowers",)))
     FOX = (230, GROUND); OWL = (850, GROUND)
 
@@ -93,7 +93,7 @@ def make_episode(n):
         elif key == "flowers": flower(c, x, y - 30, 46, FLOWER_COLS[k], p)
 
     def draw(c, t):
-        if kind != "night":
+        if kind not in ("night", "dusk"):
             cloud(c, 200 + t * 4, 420, 0.8); cloud(c, 860 - t * 3, 640, 0.6)
         if key == "apples":
             for k, (ax, ay) in enumerate(CROWN):
@@ -167,7 +167,7 @@ def make_episode(n):
              4: [79, None, 76, None, 72, None, 76, None, 79, 81, 79, None, 76, None, None, None],
              5: [74, None, 77, None, 81, None, 77, None, 76, None, 72, None, 74, None, None, None],
              6: [72, None, 79, None, 77, None, 76, None, 74, None, 76, None, 72, None, None, None]}
-    S.music(tunes[n], beat=0.65, style=("box" if kind == "night" else "pluck"), gain=0.55)
+    S.music(tunes[n], beat=0.65, style=("box" if kind in ("night", "dusk") else "pluck"), gain=0.55)
     S.pop(0.1, 0.25); S.chime(0.15, 1046, 4, 0.07, 0.2)
     for k in range(10):
         t0 = START + k * STEP
@@ -189,7 +189,7 @@ def badge_overlay(c, t):
 
 if __name__ == "__main__":
     n = int(sys.argv[1]); bg, draw, S, kind, E = make_episode(n)
-    name = f"/home/claude/shorts/out/count/count{n:02d}_{E['key']}"
+    name = f"/home/claude/shorts/out/count/count{n:02d}_{E['key']}" + ("_dusk" if "--dusk" in sys.argv else "")
     import os; os.makedirs("/home/claude/shorts/out/count", exist_ok=True)
     if SAFE and "--still" in sys.argv:
         still_safe(bg, draw, [1.8, 14, 34], name + "_safe_strip.png", kind, overlay=badge_overlay, ui=True, scale=0.3)
