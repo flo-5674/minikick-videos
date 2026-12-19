@@ -14,3 +14,10 @@
   - Sa 26.12. 09:00 Wochenzusammenschnitt 2 (16:9, 2:22 min: Busch 1–3, Pip 1–2, Keksdieb)
   - So 27.12. 18:31 Count #5 Fireflies (Dämmerung)
 - Automatische Läufe: So 27.12. 20:43 (plant KW 53) und So 3.1. 20:43 (plant KW 1/2027).
+
+## 19.12.2026 – Umstellung auf neues System (ab 21.12.)
+- Pip neu (türkis, gelbe Punkte, orange Blüte) in 2D-Engine; Pip #1/#2, Keksdieb und Zusammenschnitt 2 neu gerendert und in Metricool getauscht.
+- 3 KI-Clips (OpenArt) geprüft (keine Ähnlichkeit zu Filmfiguren), mit ki_finish fertiggestellt und geplant:
+  - Mi 23.12 15:06 Pip niest (Vivix, 65 Cr)
+  - Do 24.12 15:02 Fips & Schneeflocke (Vivix, 65 Cr)
+  - So 27.12 18:16 Pip als Baumspitze (Seedance 2.5 720p, 1.300 Cr) – Abendlicht, daher Sonntagabend-Slot
