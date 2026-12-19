@@ -109,3 +109,17 @@ Bezahltes Thumbnail-Tool erst nach der Testphase erwägen, und nur wenn die Zahl
   Bestehende Zeilen nie ändern oder löschen, außer Florian bittet darum. Geplante Zahlungen auf „bezahlt“ setzen,
   wenn sie erfolgt sind.
 - OpenArt Plus: 298,30 € am 19.12.2026 bezahlt (1. Jahr), Verlängerung 19.12.2027 zu ca. 397,73 € (geplant).
+
+## 11. KI-Clips mit OpenArt (Plus-Abo seit 19.12.2026, 12.000 Credits/Monat)
+- Projekt „Personal Project“ (id tJ7fUcQ878nwhbyIqOiJ). Figuren-Vorlagen (visualReferences {type:"character", id}):
+  Maple character:l0G6v9T-A7G_O6sIp_i3 · Hoot character:gw6-3ShoXKnGg76WitMw · Pip character:NQjn0myMlhvqWD0Hhz-A ·
+  Fips character:vnENf9YKqsNU_PGS9UFq  (im Prompt als @Maple, @Hoot, @Pip, @Fips).
+- Pro Woche: 2 Clips Vivix W1 element2video, 10 s, 9:16, 720p (~65 Credits) + 1 Highlight Seedance 2.5 Draft
+  element2video 10 s 9:16 (~605 Credits). Budget ≤ 3.500 Credits/Monat; Kosten vorher mit openart_model_cost prüfen.
+- Stil: „stylized 3D animated feature-film look, cute family-friendly“, KEINE Studio-/Markennamen (nicht „Pixar“,
+  „Disney“ …), keine fremden Figuren, keine Sprache, kein Text im Bild, eigene/generische Musik.
+- Ergebnis von cdn.openart.ai herunterladen, mit ffmpeg „KI-generiert“-Label unten rechts einbrennen (wie ki_label_safe:
+  weiß, dunkle Kontur, ~24 px, rechts unten bei x≈1048-Textbreite, y≈1902 auf 1080×1920), Ton normalisieren
+  (loudnorm I=-16), nach GitHub pushen und wie alle Shorts einplanen (madeForKids true). Clip vorher in Frames prüfen:
+  Figuren erkennbar? nichts Gruseliges/Verzerrtes? Sonst verwerfen.
+- Neue Credit-Käufe in die Finanztabelle (Abschnitt 10).
