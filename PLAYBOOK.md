@@ -91,3 +91,11 @@ Skripte erwarten `/home/claude/shorts/engine` und schreiben nach `/home/claude/s
 ## 8. Jahreszeit
 Dezember/Januar: Winter-Optik (KIND "snow", Maple mit Schal) ist gern gesehen. Weihnachten vorbei → ab 27.12. keine
 Weihnachtsdeko mehr, Winter/Schnee ist ok. Silvester ohne Feuerwerkslärm (Kinder/Tiere).
+
+## 9. Qualität stetig verbessern (vereinbart 19.12.2026, kein Bezahl-Tool)
+Kein OpenArt/keine KI-Video-Generatoren – unser eigener Zeichenstil ist die Marke. Stattdessen pro Wochenlauf
+mindestens EINE kleine Verbesserung an Engine oder Formaten einbauen und im WEEKLY_LOG notieren, z. B.:
+- lebendigere Animation (Squash & Stretch beim Springen/Landen, mehr Mimik, Blinzeln, Ohren-/Schwanz-Nachschwingen)
+- neue Orte/Hintergründe (Wald, Strand, Zuhause/Zimmer, Bauernhof) statt nur Wiese/Schnee
+- besserer Sound (mehr Geräusche, abwechslungsreichere eigene Melodien)
+Bezahltes Thumbnail-Tool erst nach der Testphase erwägen, und nur wenn die Zahlen hohe Impressionen, aber niedrige Klickrate zeigen.
