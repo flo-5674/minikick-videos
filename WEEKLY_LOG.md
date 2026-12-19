@@ -21,3 +21,14 @@
   - Mi 23.12 15:06 Pip niest (Vivix, 65 Cr)
   - Do 24.12 15:02 Fips & Schneeflocke (Vivix, 65 Cr)
   - So 27.12 18:16 Pip als Baumspitze (Seedance 2.5 720p, 1.300 Cr) – Abendlicht, daher Sonntagabend-Slot
+
+## 19.12.2026 abends – KW52 komplett auf OpenArt umgestellt (Florians Entscheidung)
+- Alle noch offenen 2D-Shorts 20.–27.12. durch OpenArt-Clips ersetzt (gleiche Slots): Maschine, Gute Nacht Wald,
+  Äpfel zählen (Zahlen 1–5), Busch/Ente, Wo ist Pip (Geschenke), Schneebälle zählen (1–5), Hecke/Schwein, Keksdieb
+  (Seedance 12 s), Weihnachtsmorgen-Überraschung (Zählen unsauber → ohne Zahlen), Gute Nacht Pip.
+- Zusammenschnitt 2 neu aus den Rohclips (engine/compile_ki.py), Thumbnail + Beitrag neu (engine/thumb_week52_ki.py).
+- Credits: Stand 23:15 noch 7.764. Vivix 15 s ≈ 95, Seedance 2.5 720p 12 s ≈ 1.560.
+- Neues Profilbild im 3D-Look an Florian geschickt (lädt er selbst hoch).
+- Upload-Plan jetzt eigene Tabelle „Minikick Upload-Plan“ (getrennt von Finanzen).
+- Wochenplanungen KW53/KW1 als neue geplante Aufgaben mit OpenArt-Zugang angelegt; alte KW53-Aufgabe deaktiviert,
+  alte KW1-Aufgabe (trig_01LfVWABqHXvwMNDsRc2UQgM) konnte nicht deaktiviert werden → Florian gefragt.
