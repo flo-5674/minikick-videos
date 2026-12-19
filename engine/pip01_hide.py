@@ -6,7 +6,7 @@ from animals import *
 
 TOTAL = 24.0; KIND = "day"
 FX, HX = 210, 410
-RED, YEL, BLU, GRN = (0.88, 0.18, 0.20), (1, 0.84, 0.18), (0.32, 0.52, 0.92), (0.42, 0.78, 0.36)
+RED, YEL, BLU, GRN = (0.88, 0.18, 0.20), (1, 0.84, 0.18), (0.32, 0.52, 0.92), PIP
 ROUNDS = [  # start, found, end, colour, object
     (1.2, 5.2, 6.8, RED, "mushroom"),
     (7.0, 11.0, 12.6, YEL, "sunflower"),
