@@ -111,9 +111,16 @@ Bezahltes Thumbnail-Tool erst nach der Testphase erwägen, und nur wenn die Zahl
 - OpenArt Plus: 298,30 € am 19.12.2026 bezahlt (1. Jahr), Verlängerung 19.12.2027 zu ca. 397,73 € (geplant).
 
 ## 11. KI-Clips mit OpenArt (Plus-Abo seit 19.12.2026, 12.000 Credits/Monat)
-- Projekt „Personal Project“ (id tJ7fUcQ878nwhbyIqOiJ). Figuren-Vorlagen (visualReferences {type:"character", id}):
-  Maple character:l0G6v9T-A7G_O6sIp_i3 · Hoot character:gw6-3ShoXKnGg76WitMw · Pip character:NQjn0myMlhvqWD0Hhz-A ·
-  Fips character:vnENf9YKqsNU_PGS9UFq  (im Prompt als @Maple, @Hoot, @Pip, @Fips).
+- Projekt „Personal Project“ (id tJ7fUcQ878nwhbyIqOiJ). Feste 3D-Figuren-Vorlagen (freigegeben von Florian 19.12.),
+  in visualReferences als {type:"character", id:<handle>}, im Prompt mit @Name:
+  @Maple character:l0G6v9T-A7G_O6sIp_i3 · @Hoot character:gw6-3ShoXKnGg76WitMw · @Fips character:vnENf9YKqsNU_PGS9UFq ·
+  @Pip Bluete character:NQjn0myMlhvqWD0Hhz-A (türkis, gelbe Punkte, orange Blüte = Pips Grundform) ·
+  @Pip Sonne character:Nes4HdMoq5dBvjUI2Qg8 (orange-gelb gestreift, Blatt-Hut) ·
+  @Pip Lila character:e3fq4E-ES_52fSNmI8NI (lila, rosa Bauch, gelbes Halstuch).
+  Pip ist ein Gestaltwandler und kann zwischen den drei Formen wechseln. Pip ist NIE grün (zu nah an einer bekannten Filmfigur).
+- PFLICHT-CHECK jedes KI-Clips: Ähnelt eine Figur einer bekannten Film-/Serienfigur (z. B. grünes Chamäleon mit
+  Riesenaugen)? → Clip verwerfen, nicht veröffentlichen.
+- Nachbearbeitung: `python3 engine/ki_finish.py roh.mp4 fertig.mp4` (1080×1920, KI-Label, Ton normalisiert).
 - Pro Woche: 2 Clips Vivix W1 element2video, 10 s, 9:16, 720p (~65 Credits) + 1 Highlight Seedance 2.5 Draft
   element2video 10 s 9:16 (~605 Credits). Budget ≤ 3.500 Credits/Monat; Kosten vorher mit openart_model_cost prüfen.
 - Stil: „stylized 3D animated feature-film look, cute family-friendly“, KEINE Studio-/Markennamen (nicht „Pixar“,
