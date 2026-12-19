@@ -131,7 +131,7 @@ Bezahltes Thumbnail-Tool erst nach der Testphase erwägen, und nur wenn die Zahl
   (Fredoka, weiß mit Kontur, oben mittig im sicheren Bereich) mit `engine/count_overlay.py` genau beim Erscheinen einblenden.
   Klappt das Zählen im Clip nicht sauber, als normale Geschichte ohne Zahlen veröffentlichen.
 - Ton prüfen: Klingt ein Geräusch unnatürlich (z. B. Niesen), mit text-to-sfx/text-to-music (wenige Credits) neu mischen.
-- Upload-Plan: Blatt „Upload-Plan“ in der Tabelle „Minikick Einnahmen und Ausgaben“ (Abschnitt 10) bei jeder Planung
+- Upload-Plan: eigene Tabelle „Minikick Upload-Plan“ (Claude Sheets, Artifact 8dca07cb-3759-4512-b4ec-fa692ebc7508, Workbook-Node 224c92f7-a27b, getrennt von den Finanzen!) bei jeder Planung
   aktualisieren (Datum, Uhrzeit, Titel, Inhalt, Figuren, Werkzeug, Credits, Status).
 - Stil: „stylized 3D animated feature-film look, cute family-friendly“, KEINE Studio-/Markennamen (nicht „Pixar“,
   „Disney“ …), keine fremden Figuren, keine Sprache, kein Text im Bild, eigene/generische Musik.
