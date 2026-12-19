@@ -99,3 +99,13 @@ mindestens EINE kleine Verbesserung an Engine oder Formaten einbauen und im WEEK
 - neue Orte/Hintergründe (Wald, Strand, Zuhause/Zimmer, Bauernhof) statt nur Wiese/Schnee
 - besserer Sound (mehr Geräusche, abwechslungsreichere eigene Melodien)
 Bezahltes Thumbnail-Tool erst nach der Testphase erwägen, und nur wenn die Zahlen hohe Impressionen, aber niedrige Klickrate zeigen.
+
+## 10. Finanzen-Tabelle (seit 19.12.2026)
+- Claude Sheet „Minikick Einnahmen und Ausgaben“: https://claude.ai/artifact/RB8YetTbJghbv51TM72X9Y
+  (über den Claude-Docs-Connector: erst guide topic.sheets, dann read/update; Blatt „Finanzen“, Tabelle ab Zeile 7,
+  Kennzahlen B1:B4 rechnen sich selbst).
+- Jede neue Ausgabe oder Einnahme, von der ein Lauf erfährt (z. B. zusätzliche OpenArt-Credits, neues Abo, erste
+  YouTube-Einnahmen laut Florian), als neue Zeile unten anhängen: Datum, Art, Kategorie, Beschreibung, Betrag, Status.
+  Bestehende Zeilen nie ändern oder löschen, außer Florian bittet darum. Geplante Zahlungen auf „bezahlt“ setzen,
+  wenn sie erfolgt sind.
+- OpenArt Plus: 298,30 € am 19.12.2026 bezahlt (1. Jahr), Verlängerung 19.12.2027 zu ca. 397,73 € (geplant).
