@@ -67,6 +67,18 @@ Skripte erwarten `/home/claude/shorts/engine` und schreiben nach `/home/claude/s
 - Nach `updateScheduledPost` ändert sich die id, die uuid bleibt.
 - Geparkte Entwürfe (draft:true) gibt es evtl. noch – nicht löschen.
 
+## 6b. Thumbnail + Beitrag zum Wochenzusammenschnitt (Florian lädt selbst hoch)
+- Jede Woche für den Samstags-Zusammenschnitt: **Thumbnail 1280×720 PNG** und **Beitragsbild 1080×1080 PNG** im
+  bewegten Stil (Figuren springen/fliegen, Bewegungslinien, Strahlenkranz, leicht gekippter Horizont, Konfetti/Funkeln,
+  kein Text; Beitragsbild zusätzlich runder oranger Play-Button – KEIN YouTube-Logo nachbauen).
+  Vorlage: `engine/thumb_template.py` (Funktion `scene(W, H, out, play)`; Motive auf die Geschichten der Woche anpassen).
+  Auch in klein (320×180) prüfen: Figuren erkennbar, nichts abgeschnitten.
+- Dazu `Beitrag_Text.txt` (Englisch, 3–5 Zeilen, Emojis, Hinweis auf das Video, 3–4 Hashtags).
+- Ablage: `thumbnails/<KW>/Thumbnail_Rueckblick_N.png`, `Beitrag_Rueckblick_N.png`, `Beitrag_Text.txt`, pushen.
+- In der Zusammenfassung an Florian immer einen Block **„Für dich zum Hochladen am Samstag (nach 9 Uhr)“** mit den drei
+  raw-Links (https://raw.githubusercontent.com/flo-5674/minikick-videos/main/thumbnails/<KW>/...) und den Schritten:
+  Thumbnail in YouTube Studio beim Video hochladen; Beitrag über + → Beitrag, Bild + Text, Video verknüpfen.
+
 ## 7. Wöchentliche Auswertung (montags, vor dem Planen)
 1. Metricool-Analytics für YouTube der letzten 7–14 Tage holen (Aufrufe, Wiedergabezeit/Ø-Wiedergabedauer,
    Abos, Likes pro Video). Erst `getAnalyticsAvailableMetrics`, dann `getAnalyticsDataByMetrics`.
