@@ -52,7 +52,7 @@ def draw(c, t):
         else:
             k = seg(t, REVEAL, REVEAL + 0.4)
             pcol = tuple(lerp(a, b, k) for a, b in zip(TRAY_COL, (0.95, 0.35, 0.40)))       # blushes red
-            if t >= 22.5: pcol = (0.42, 0.78, 0.36)                                        # happy green again
+            if t >= 22.5: pcol = PIP                                                      # his own turquoise again
             mood = "surprised" if t < 20 else ("sad" if t < 21.5 else "happy2")
             jump = hop(t, REVEAL, REVEAL + 0.5, 1, 60) + hop(t, 24.5, 26.5, 3, 30)
             chameleon(c, tx + 40, TRAY_Y - 6 - jump, 0.55, t, col=pcol, mood=mood, blink=False, flip=True)

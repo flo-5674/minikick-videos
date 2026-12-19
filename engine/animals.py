@@ -97,8 +97,10 @@ def giggle(S, at, base=900, gain=0.15):
     for k in range(5): S.add(S.tone(base + (k % 2) * 120, 0.12, 20, 0.2), at + k * 0.13, gain)
 
 # ------------------------------------------------------------------ Pip the chameleon
-def chameleon(c, x, y, s, t, col=(0.40, 0.78, 0.35), mood="happy", blink=None, flip=False, rainbow=0.0, look=0.0):
-    """(x, y) = feet. col = body colour (camouflage). rainbow>0 cycles through colours."""
+PIP = (0.20, 0.72, 0.78)   # Pip's own look since 19.12.2026: turquoise + yellow dots + orange flower (not green!)
+def chameleon(c, x, y, s, t, col=PIP, mood="happy", blink=None, flip=False, rainbow=0.0, look=0.0, flower=True):
+    """(x, y) = feet. col = body colour (camouflage). rainbow>0 cycles through colours.
+    Yellow polka dots show only in his own turquoise colour; the orange flower always stays (a hint when he hides)."""
     if blink is None: blink = ((t + 0.3) % 3.2) < 0.13
     if rainbow > 0:
         cols = [(0.95, 0.3, 0.3), (1, 0.6, 0.2), (1, 0.88, 0.25), (0.35, 0.78, 0.35), (0.3, 0.6, 0.95), (0.65, 0.4, 0.9)]
@@ -129,6 +131,13 @@ def chameleon(c, x, y, s, t, col=(0.40, 0.78, 0.35), mood="happy", blink=None, f
     else: c.arc(118, -62, 16, 0.2, PI - 0.6)
     c.stroke()
     circle(c, 96, -62, 8, (1, 0.5, 0.55, 0.5))
+    if col == PIP and rainbow == 0:
+        for (dx, dy, r) in [(-40, -70, 9), (-10, -88, 7), (20, -60, 8), (-60, -55, 6), (35, -85, 6), (75, -75, 5)]: circle(c, dx, dy, r, (1, 0.86, 0.25))
+    if flower:
+        c.save(); c.translate(108, -122)
+        for k in range(8):
+            a = k * PI / 4; circle(c, 15 * math.cos(a), 15 * math.sin(a) * 0.8, 10, (1, 0.55, 0.15))
+        circle(c, 0, 0, 9, (1, 0.85, 0.25)); c.restore()
     c.restore()
 
 def mushroom(c, x, y, s=1.0):

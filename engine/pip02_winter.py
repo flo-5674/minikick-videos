@@ -6,7 +6,7 @@ from animals import *
 
 TOTAL = 24.0; KIND = "snow"
 FX, HX = 210, 410
-RED, YEL, BLU, GRN = (1.0, 0.55, 0.12), (0.62, 0.35, 0.85), (1.0, 0.45, 0.68), (0.42, 0.78, 0.36)   # here: orange, purple, pink
+RED, YEL, BLU, GRN = (1.0, 0.55, 0.12), (0.62, 0.35, 0.85), (1.0, 0.45, 0.68), PIP   # here: orange, purple, pink
 ROUNDS = [  # start, found, end, colour, object
     (1.2, 5.2, 6.8, RED, "bauble"),
     (7.0, 11.0, 12.6, YEL, "bauble"),
