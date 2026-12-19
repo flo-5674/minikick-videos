@@ -121,8 +121,18 @@ Bezahltes Thumbnail-Tool erst nach der Testphase erwägen, und nur wenn die Zahl
 - PFLICHT-CHECK jedes KI-Clips: Ähnelt eine Figur einer bekannten Film-/Serienfigur (z. B. grünes Chamäleon mit
   Riesenaugen)? → Clip verwerfen, nicht veröffentlichen.
 - Nachbearbeitung: `python3 engine/ki_finish.py roh.mp4 fertig.mp4` (1080×1920, KI-Label, Ton normalisiert).
-- Pro Woche: 2 Clips Vivix W1 element2video, 10 s, 9:16, 720p (~65 Credits) + 1 Highlight Seedance 2.5 Draft
-  element2video 10 s 9:16 (~605 Credits). Budget ≤ 3.500 Credits/Monat; Kosten vorher mit openart_model_cost prüfen.
+- SEIT 19.12.2026 (Florians Entscheidung): ALLE Shorts werden mit OpenArt erstellt, keine gezeichneten 2D-Shorts mehr.
+  Nur der Samstags-Zusammenschnitt (16:9, lang) wird weiter SELBST aus den fertigen Clips der Woche gebaut (0 Credits):
+  `python3 engine/compile_ki.py out.mp4 clip1.mp4 clip2.mp4 ...` (9:16-Clips mittig auf unscharfem 16:9-Hintergrund).
+- Standard pro Short: Vivix W1 element2video, 15 s, 9:16, 720p. Pro Woche 1 Highlight mit Seedance 2.5 element2video
+  720p 12 s (~1.560 Credits). Credits bis zum monatlichen Auffüllen (19.) möglichst aufbrauchen, aber nie ins Minus planen.
+- OpenArt Plus startet max. 4 Videos gleichzeitig → in Runden zu 4 abschicken, warten, nächste Runde.
+- Zähl-Shorts: Prompt mit genau 5 Dingen, die nacheinander erscheinen; danach Frames prüfen und große Zahlen 1–5
+  (Fredoka, weiß mit Kontur, oben mittig im sicheren Bereich) mit `engine/count_overlay.py` genau beim Erscheinen einblenden.
+  Klappt das Zählen im Clip nicht sauber, als normale Geschichte ohne Zahlen veröffentlichen.
+- Ton prüfen: Klingt ein Geräusch unnatürlich (z. B. Niesen), mit text-to-sfx/text-to-music (wenige Credits) neu mischen.
+- Upload-Plan: Blatt „Upload-Plan“ in der Tabelle „Minikick Einnahmen und Ausgaben“ (Abschnitt 10) bei jeder Planung
+  aktualisieren (Datum, Uhrzeit, Titel, Inhalt, Figuren, Werkzeug, Credits, Status).
 - Stil: „stylized 3D animated feature-film look, cute family-friendly“, KEINE Studio-/Markennamen (nicht „Pixar“,
   „Disney“ …), keine fremden Figuren, keine Sprache, kein Text im Bild, eigene/generische Musik.
 - Ergebnis von cdn.openart.ai herunterladen, mit ffmpeg „KI-generiert“-Label unten rechts einbrennen (wie ki_label_safe:
