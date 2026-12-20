@@ -32,3 +32,11 @@
 - Upload-Plan jetzt eigene Tabelle „Minikick Upload-Plan“ (getrennt von Finanzen).
 - Wochenplanungen KW53/KW1 als neue geplante Aufgaben mit OpenArt-Zugang angelegt; alte KW53-Aufgabe deaktiviert,
   alte KW1-Aufgabe (trig_01LfVWABqHXvwMNDsRc2UQgM) konnte nicht deaktiviert werden → Florian gefragt.
+
+## 20.12.2026 – QA aller KW52-Videos (Florians Auftrag "prüfen und selbst verbessern")
+- Geprüft: Bilder (15 Frames je Clip), Lautheit (EBU R128), Sprache (Whisper: keine echte Sprache), Label, Länge.
+- Fixes: Busch/Ente – ruhiger Anfang 1,6× beschleunigt (15→12,3 s); Wo ist Pip – Ende mit Maples Rücken
+  abgeschnitten (→10,7 s); Schneebälle – Zahl 5 verdeckte ab ~10 s die Karotte → endet bei 9,7 s;
+  Keksdieb, Baumspitze, Niesen – zu leise (−18,6/−17,3/−16,9 LUFS) → auf ≈ −16 LUFS angehoben.
+- Zusammenschnitt 2 mit den korrigierten Rohclips neu gebaut.
+- Rest ok (kleine KI-Unschärfe beim Schwein ~6,5 s, zweite Ente im Busch – vertretbar).
