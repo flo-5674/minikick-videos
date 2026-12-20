@@ -140,3 +140,14 @@ Bezahltes Thumbnail-Tool erst nach der Testphase erwägen, und nur wenn die Zahl
   (loudnorm I=-16), nach GitHub pushen und wie alle Shorts einplanen (madeForKids true). Clip vorher in Frames prüfen:
   Figuren erkennbar? nichts Gruseliges/Verzerrtes? Sonst verwerfen.
 - Neue Credit-Käufe in die Finanztabelle (Abschnitt 10).
+
+## 12. Texte (Titel, Beschreibungen, Beiträge) – seit 20.12.2026
+- Inhaltlich absolut jugendfrei und familienfreundlich (FSK 0 / PG): keine Gewalt, keine Schimpfwörter, keine nicht jugendfreien Themen.
+- Zielgruppe der TEXTE sind ausdrücklich Erwachsene (vor allem junge Frauen/Mütter): professioneller, erwachsener,
+  natürlicher Ton auf Augenhöhe. NICHT kindlich, verniedlichend oder belehrend. Kein "for kids", kein "Can YOU…?!",
+  keine Großbuchstaben-Ausrufe, sparsam mit Emojis (max. 1 im Text, keine im Titel).
+- Titelformat: "<Szene> | <Art> #shorts", z. B. "Where Is Pip? | Hide-and-Seek Animation #shorts".
+- Beschreibung: 1–2 sachliche Sätze, was passiert + "wordless"; dazu 4–5 Hashtags wie #animation #wordless #cozy.
+- WICHTIG: madeForKids bleibt TRUE. Die Videos selbst (Zeichentrick-Tiere, Zählen, Einschlafen) sind nach
+  YouTube/FTC-Kriterien kindgerichtet; eine andere Text-Zielgruppe ändert das nicht. Nur auf Florians ausdrückliche,
+  bewusste Entscheidung für ein neues Erwachsenen-Konzept (andere Inhalte) ändern.
