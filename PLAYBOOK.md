@@ -151,3 +151,10 @@ Bezahltes Thumbnail-Tool erst nach der Testphase erwägen, und nur wenn die Zahl
 - WICHTIG: madeForKids bleibt TRUE. Die Videos selbst (Zeichentrick-Tiere, Zählen, Einschlafen) sind nach
   YouTube/FTC-Kriterien kindgerichtet; eine andere Text-Zielgruppe ändert das nicht. Nur auf Florians ausdrückliche,
   bewusste Entscheidung für ein neues Erwachsenen-Konzept (andere Inhalte) ändern.
+
+## 13. Qualitätscheck vor dem Einplanen (seit 20.12.2026)
+- 15 Frames je Clip ansehen (ffmpeg fps=15/Dauer, tile=8x2): KI-Fehler, doppelte Figuren, unschöne Enden (Rücken zur Kamera) → Ende kürzen.
+- Lange ruhige Anfänge (>4 s ohne Handlung) mit setpts/atempo 1,5–1,6× beschleunigen statt abschneiden (Geräusche bleiben).
+- Zählzahlen dürfen nichts Wichtiges verdecken (count_overlay --end setzen).
+- Lautheit messen (ebur128): Ziel −16…−14 LUFS; leiser als −16,5 → loudnorm I=-15 nachziehen.
+- Sprache prüfen: `HF_HUB_DISABLE_XET=1` + faster-whisper "base" (Audio per ffmpeg als f32 16 kHz übergeben); echte Wörter → Clip neu oder Ton neu mischen.
