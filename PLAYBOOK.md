@@ -186,3 +186,12 @@ Bezahltes Thumbnail-Tool erst nach der Testphase erwägen, und nur wenn die Zahl
 - Ab 28.12.2026: Shorts deutlich erwachsener (familienfreundlich/FSK 0, aber Humor/Themen für junge Frauen & Mütter).
   Nur bei diesen neuen, wirklich erwachsenen Shorts madeForKids = false.
 - Vor dem 27.12. 20:43: 3–4 Konzepte mit Florian abstimmen und die KW53-Planung (trig_017bqiKiwnbyLxPwJJTR8ez8) umstellen.
+
+## 17. Florians 7 Regeln für die neue Richtung (21.12.2026, handschriftlich)
+1. Sei besonders oder du wirst ignoriert → eine Persönlichkeit erschaffen.
+2. Videos für den TV kreieren → schlechte Qualität ist dort schwerer zu verstecken (Qualität hoch halten).
+3. Lange Formate (wenn möglich).
+4. Kopiere nicht deine Nische.
+5. Baue keinen Faceless Channel, baue eine Show → Leute müssen zurückkommen wollen (z. B. EP1 / EP2 / EP3).
+6. Gehe global.
+7. YouTube erkennt zu viele Uploads (Upload-Menge kritisch prüfen).
