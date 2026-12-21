@@ -169,3 +169,4 @@ Bezahltes Thumbnail-Tool erst nach der Testphase erwägen, und nur wenn die Zahl
 - Zahlen dürfen die gezählten Dinge nicht verdecken (count_overlay --x 0.2 oder 0.8 wählen).
 - Wenn das KI-Video nicht sauber genau 1,2,3,4,5 zeigt (z. B. Korb springt von 1 auf 3): KEINE Zahlen, als
   Geschichte veröffentlichen oder neu generieren. Lieber kein Zählvideo als ein falsches.
+- Beim ERSETZEN einer Datei gleichen Namens liefert raw.githubusercontent.com (main) bis zu ~5 Min die alte Version → für Metricool immer die Commit-URL nehmen: https://raw.githubusercontent.com/flo-5674/minikick-videos/<commit-hash>/<pfad> und vorher per cmp prüfen.
