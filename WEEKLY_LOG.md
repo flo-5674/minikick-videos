@@ -40,3 +40,10 @@
   Keksdieb, Baumspitze, Niesen – zu leise (−18,6/−17,3/−16,9 LUFS) → auf ≈ −16 LUFS angehoben.
 - Zusammenschnitt 2 mit den korrigierten Rohclips neu gebaut.
 - Rest ok (kleine KI-Unschärfe beim Schwein ~6,5 s, zweite Ente im Busch – vertretbar).
+
+## 21.12.2026 – Fehler Äpfel-Zählvideo (Florians Feedback)
+- "Count the Apples" (veröffentlicht 21.12. 10:09): Äpfel im Korb passten nicht zu den Zahlen. Nicht mehr änderbar.
+- Ursache: Zahlen nach dem Fall-Moment gesetzt, nicht nach tatsächlich sichtbarer Anzahl gezählt.
+- Schneebälle (22.12.) daraufhin Bild für Bild nachgezählt: Zahlen 3 und 4 kamen zu früh/spät → neu getimt
+  (0,3 / 2,9 / 3,9 / 6,4 / 7,4 s) und nach links verschoben, damit sie den Turm nicht verdecken. Neu eingeplant.
+- Neue harte Regel PLAYBOOK Abschnitt 14.

@@ -158,3 +158,13 @@ Bezahltes Thumbnail-Tool erst nach der Testphase erwägen, und nur wenn die Zahl
 - Zählzahlen dürfen nichts Wichtiges verdecken (count_overlay --end setzen).
 - Lautheit messen (ebur128): Ziel −16…−14 LUFS; leiser als −16,5 → loudnorm I=-15 nachziehen.
 - Sprache prüfen: `HF_HUB_DISABLE_XET=1` + faster-whisper "base" (Audio per ffmpeg als f32 16 kHz übergeben); echte Wörter → Clip neu oder Ton neu mischen.
+
+## 14. ZÄHLVIDEOS – harte Regel (seit 21.12.2026, nach Fehler bei den Äpfeln)
+- Jede eingeblendete Zahl MUSS exakt der Anzahl der Dinge entsprechen, die in dem Moment sichtbar fertig daliegen
+  (im Korb, gestapelt …). Nicht nach dem "Fallen"/"Ankommen" schätzen, sondern zählen.
+- Vorgehen: Timeline mit 0,5-s-Frames samt Zeitstempel bauen (ffmpeg drawtext pts), für JEDES Bild die Anzahl
+  notieren, Zahl k erst ab dem ersten Frame mit genau k Dingen zeigen. Danach Kontrollbilder kurz nach jedem
+  Zahlenwechsel UND kurz vor dem nächsten ansehen – Zahl und Anzahl müssen bei allen übereinstimmen.
+- Zahlen dürfen die gezählten Dinge nicht verdecken (count_overlay --x 0.2 oder 0.8 wählen).
+- Wenn das KI-Video nicht sauber genau 1,2,3,4,5 zeigt (z. B. Korb springt von 1 auf 3): KEINE Zahlen, als
+  Geschichte veröffentlichen oder neu generieren. Lieber kein Zählvideo als ein falsches.
