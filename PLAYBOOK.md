@@ -180,3 +180,9 @@ Bezahltes Thumbnail-Tool erst nach der Testphase erwägen, und nur wenn die Zahl
 - Kamerawechsel innerhalb eines Clips verändern oft Mengen/Positionen → "ONE continuous shot, locked-off static camera" verwenden.
 - Prüfen IMMER mit 3 Bildern/s in großer Ansicht (≥200 px breit), Problemstellen mit 6–8 Bildern/s.
 - Videos vor dem Einplanen Florian zur Kontrolle schicken (sein Wunsch vom 21.12.).
+
+## 16. Richtungswechsel zu Erwachsenen-Content (beschlossen 21.12.2026)
+- Bis einschließlich So 27.12.2026 laufen die bisherigen Kinder-Stil-Shorts wie geplant, madeForKids bleibt TRUE.
+- Ab 28.12.2026: Shorts deutlich erwachsener (familienfreundlich/FSK 0, aber Humor/Themen für junge Frauen & Mütter).
+  Nur bei diesen neuen, wirklich erwachsenen Shorts madeForKids = false.
+- Vor dem 27.12. 20:43: 3–4 Konzepte mit Florian abstimmen und die KW53-Planung (trig_017bqiKiwnbyLxPwJJTR8ez8) umstellen.
