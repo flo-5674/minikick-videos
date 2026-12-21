@@ -171,3 +171,12 @@ Bezahltes Thumbnail-Tool erst nach der Testphase erwägen, und nur wenn die Zahl
 - Wenn das KI-Video nicht sauber genau 1,2,3,4,5 zeigt (z. B. Korb springt von 1 auf 3): KEINE Zahlen, als
   Geschichte veröffentlichen oder neu generieren. Lieber kein Zählvideo als ein falsches.
 - Beim ERSETZEN einer Datei gleichen Namens liefert raw.githubusercontent.com (main) bis zu ~5 Min die alte Version → für Metricool immer die Commit-URL nehmen: https://raw.githubusercontent.com/flo-5674/minikick-videos/<commit-hash>/<pfad> und vorher per cmp prüfen.
+
+## 15. Was die KI (Vivix/Seedance) schlecht kann – vermeiden (seit 21.12.2026)
+- Mehrere GLEICHE Gegenstände (Kekse auf Blech, Geschenke in Reihe, Äpfel im Korb): Anzahl springt, Dinge tauchen
+  aus dem Nichts auf oder wechseln die Farbe. → Geschichten mit EINEM Hauptgegenstand bauen (ein Keks, ein Geschenk, ein Ball).
+- Zähl-Videos nur mit strenger Prüfung (Abschnitt 14) und immer 3–4 Varianten generieren.
+- Gleiche Figuren doppelt (zwei Enten): im Prompt "only ONE …, it never duplicates" schreiben und prüfen.
+- Kamerawechsel innerhalb eines Clips verändern oft Mengen/Positionen → "ONE continuous shot, locked-off static camera" verwenden.
+- Prüfen IMMER mit 3 Bildern/s in großer Ansicht (≥200 px breit), Problemstellen mit 6–8 Bildern/s.
+- Videos vor dem Einplanen Florian zur Kontrolle schicken (sein Wunsch vom 21.12.).
