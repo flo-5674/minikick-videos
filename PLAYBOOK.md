@@ -162,6 +162,7 @@ Bezahltes Thumbnail-Tool erst nach der Testphase erwägen, und nur wenn die Zahl
 ## 14. ZÄHLVIDEOS – harte Regel (seit 21.12.2026, nach Fehler bei den Äpfeln)
 - Jede eingeblendete Zahl MUSS exakt der Anzahl der Dinge entsprechen, die in dem Moment sichtbar fertig daliegen
   (im Korb, gestapelt …). Nicht nach dem "Fallen"/"Ankommen" schätzen, sondern zählen.
+- Zählen NUR auf GROSSEN Ausschnitten (Turm/Korb-Bereich herausschneiden, ≥140 px breit je Bild, 4 Bilder/s) – auf kleinen Vorschaubildern habe ich mich am 21.12. verzählt (4 statt 5). Endzustand zusätzlich in voller Auflösung zählen. Karotte/Deko zählt nicht mit.
 - Vorgehen: Timeline mit 0,5-s-Frames samt Zeitstempel bauen (ffmpeg drawtext pts), für JEDES Bild die Anzahl
   notieren, Zahl k erst ab dem ersten Frame mit genau k Dingen zeigen. Danach Kontrollbilder kurz nach jedem
   Zahlenwechsel UND kurz vor dem nächsten ansehen – Zahl und Anzahl müssen bei allen übereinstimmen.
