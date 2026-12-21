@@ -165,7 +165,7 @@ Bezahltes Thumbnail-Tool erst nach der Testphase erwägen, und nur wenn die Zahl
 - Vorgehen: Timeline mit 0,5-s-Frames samt Zeitstempel bauen (ffmpeg drawtext pts), für JEDES Bild die Anzahl
   notieren, Zahl k erst ab dem ersten Frame mit genau k Dingen zeigen. Danach Kontrollbilder kurz nach jedem
   Zahlenwechsel UND kurz vor dem nächsten ansehen – Zahl und Anzahl müssen bei allen übereinstimmen.
-- Während eine Zahl steht, darf KEIN weiteres Ding gesetzt/abgelegt werden – auch keine KI-Wiederholung derselben Bewegung (sonst Stück herausschneiden mit xfade 0,2 s).
+- Während eine Zahl steht, darf KEIN weiteres Ding gesetzt/abgelegt werden – auch keine KI-Wiederholung derselben Bewegung (dann NEU generieren – 3 Varianten parallel mit videoCount 3 – und die sauberste nehmen; Schnitte nur als Notlösung, das Video muss flüssig laufen).
 - Zahlen dürfen die gezählten Dinge nicht verdecken (count_overlay --x 0.2 oder 0.8 wählen).
 - Wenn das KI-Video nicht sauber genau 1,2,3,4,5 zeigt (z. B. Korb springt von 1 auf 3): KEINE Zahlen, als
   Geschichte veröffentlichen oder neu generieren. Lieber kein Zählvideo als ein falsches.

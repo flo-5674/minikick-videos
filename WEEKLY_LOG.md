@@ -48,3 +48,4 @@
   (0,3 / 2,9 / 3,9 / 6,4 / 7,4 s) und nach links verschoben, damit sie den Turm nicht verdecken. Neu eingeplant.
 - Neue harte Regel PLAYBOOK Abschnitt 14.
 - 21.12. 12:20: Florian sah bei Zahl 3 ein doppeltes Aufsetzen (KI-Wiederholung 4,35–5,55 s) → Stück herausgeschnitten (Überblendung 0,2 s), Zahlen neu: 0,3/3,15/3,85/4,95/6,45, Ende 8,4. Regel ergänzt: auch doppelte/wiederholte Bewegungen während einer Zahl sind ein Fehler.
+- 21.12. 12:45: Florian will flüssige Videos ohne Schnitt → Schneebälle komplett NEU generiert (4 Versionen: 3× Vivix, 1× Seedance, ~1.590 Credits). Gewählt Vivix-Version 2: jeder Ball genau einmal gesetzt, keine Wiederholung. Zahlen 0,8/2,7/4,5/7,0/10,0, Ende 12,0, Mitte (--x 0.5). Jeder Wechsel kontrolliert. Zusammenschnitt mit neuer Version neu gebaut. Regel: bei KI-Fehlern lieber neu generieren (mehrere Varianten) als schneiden.
