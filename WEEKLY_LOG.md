@@ -47,3 +47,4 @@
 - Schneebälle (22.12.) daraufhin Bild für Bild nachgezählt: Zahlen 3 und 4 kamen zu früh/spät → neu getimt
   (0,3 / 2,9 / 3,9 / 6,4 / 7,4 s) und nach links verschoben, damit sie den Turm nicht verdecken. Neu eingeplant.
 - Neue harte Regel PLAYBOOK Abschnitt 14.
+- 21.12. 12:20: Florian sah bei Zahl 3 ein doppeltes Aufsetzen (KI-Wiederholung 4,35–5,55 s) → Stück herausgeschnitten (Überblendung 0,2 s), Zahlen neu: 0,3/3,15/3,85/4,95/6,45, Ende 8,4. Regel ergänzt: auch doppelte/wiederholte Bewegungen während einer Zahl sind ein Fehler.
