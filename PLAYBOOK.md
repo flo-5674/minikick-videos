@@ -195,3 +195,4 @@ Bezahltes Thumbnail-Tool erst nach der Testphase erwägen, und nur wenn die Zahl
 5. Baue keinen Faceless Channel, baue eine Show → Leute müssen zurückkommen wollen (z. B. EP1 / EP2 / EP3).
 6. Gehe global.
 7. YouTube erkennt zu viele Uploads (Upload-Menge kritisch prüfen).
+- (22.12.) Kettenreaktionen/Kugelbahnen meiden: KI hält Physik nicht durch (Kugel springt aus dem Bild und taucht wieder auf, Dominosteine erscheinen aus dem Nichts, Kugel rollt durch Objekte). Bei jedem Video gezielt prüfen: Erscheint/verschwindet ein Objekt? Geht etwas durch ein anderes hindurch?
