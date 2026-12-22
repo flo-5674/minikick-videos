@@ -55,3 +55,4 @@
 - 21.12. 19:50: Metricool Starter (16 €/Monat) abgeschlossen, in Finanzen eingetragen. Beschluss: 27.12. letzter Tag Kinder-Stil, ab 28.12. Erwachsenen-Content (siehe PLAYBOOK §16).
 - 21.12. 23:40: Agenda für 22.12. (Florian): 1) Aussehen der neuen Charaktere, 2) Verhalten/Persönlichkeit der Charaktere, 3) neues Branding. Grundlage: PLAYBOOK §16/§17. Deadline Umstellung KW53-Planung: 27.12. 20:43.
 - 22.12.: Florian: Maschine-Short hat Physikfehler (Kugel springt, Dominos erscheinen, Kugel geht durch Steine) – bleibt online. Aus dem Zusammenschnitt entfernt, ebenso Äpfel-Clip (Äpfel vermehren sich im Korb).
+- 22.12. 18:40: TikTok verbunden (Metricool zeigt @minikick6; Branding: Softly Animated 🌙 / @softlyanimated). 8 TikTok-Posts angelegt (eigene Posts, nur tiktok-Provider, isAigc=true, tiktokData.title Pflicht = Caption): 22.12. 18:45 Goodnight Forest, dann gleiche Zeiten wie YouTube ohne Wochenrückblick.
