@@ -196,3 +196,9 @@ Bezahltes Thumbnail-Tool erst nach der Testphase erwägen, und nur wenn die Zahl
 6. Gehe global.
 7. YouTube erkennt zu viele Uploads (Upload-Menge kritisch prüfen).
 - (22.12.) Kettenreaktionen/Kugelbahnen meiden: KI hält Physik nicht durch (Kugel springt aus dem Bild und taucht wieder auf, Dominosteine erscheinen aus dem Nichts, Kugel rollt durch Objekte). Bei jedem Video gezielt prüfen: Erscheint/verschwindet ein Objekt? Geht etwas durch ein anderes hindurch?
+
+## 18. TikTok @softlyanimated – Satisfying-Clips (ab 22.12.2026, Probe)
+- Konzept: ruhige Satisfying/ASMR-Clips in Pastell (rosa, lavendel, mint, creme), 9:16, 10 s, eine durchgehende Einstellung, KI-Label unten rechts, isAigc=true.
+- Modell: Vivix W1 text2video, 10 s 720p = 50 Credits.
+- Funktioniert gut: Flüssigkeiten & Cremes (Frosting-Spirale, Paint Pour). Durchgefallen: Kinetic-Sand schneiden (Würfel wächst nach), Seife hobeln (Locken vermehren/verformen sich).
+- Plan: 1 Clip/Tag ~19:00 (TikTok-Abendzeit), Tabelle Upload-Plan → Blatt "TikTok".
