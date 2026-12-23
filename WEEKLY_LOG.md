@@ -67,3 +67,4 @@
 - 23.12. 22:13: TikTok Neujahr eingeplant: 28.12. 15:04 Honig, 29.12. 14:58 Gugelhupf, 30.12. 15:06 Soft-Eis, 31.12. 15:02 Wunderkerze, 01.01. 15:03 Sonnenaufgang (Titelbilder gesetzt). Glitzer nicht verwendet. Upload-Plan Zeilen 20–24.
 - 23.12. 22:20: Plan bis 19.01. im Upload-Plan eingetragen (nur Platzhalter 'Thema offen', nichts erstellt): YouTube Mo/Mi/Fr ~10 Uhr + Sa 9:00 Zusammenschnitt (Zeilen 11–22); TikTok Mo–Fr ~15 Uhr neu, Sa/So Best-of (Zeilen 37–53). Credit-Box L1:M5 (geplant ~1.705, Rest ~531).
 - 23.12. 22:45: YouTube-Mini-Serie 'Zwischen den Jahren' Teil 1–3 erstellt (je 1 Version, 225 Cr.), englische Text-Overlays (engine/text_overlay.py). Teil 3: Fips meist von hinten – Neuversuch angeboten. Noch nicht eingeplant.
+- 23.12. 22:37: Serie eingeplant: Teil 1 28.12. 10:07, Teil 2 30.12. 10:13, Teil 3 01.01. 11:04. Credits jetzt 2.011.
