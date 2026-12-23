@@ -209,3 +209,4 @@ Bezahltes Thumbnail-Tool erst nach der Testphase erwägen, und nur wenn die Zahl
 - YouTube-Kanal umbenannt in **softlyanimated** (TikTok ebenfalls @softlyanimated). Auf YouTube bleiben die Figuren Maple, Hoot, Fips, Pip.
 - ALLE automatischen Wochenplanungen sind beendet (KW53 + KW1 deaktiviert). Ab jetzt wird jede Woche gemeinsam mit Florian geplant – nichts mehr eigenständig erstellen/einplanen.
 - Neujahr 28.12.–01.01.: 1 YouTube-Beitrag pro Tag; Ausnahme Silvester 31.12. ~18:30 sanftes Feuerwerk erlaubt. Noch NICHTS erstellen – Florian entscheidet erst, ob Shorts oder längere Videos.
+- (23.12.) NEUE REGEL Florian: Alle Shorts sollen für ALLE Altersgruppen (Kinder, Jugendliche, Erwachsene) gleichermaßen spannend und unterhaltsam sein – mit Gag/Überraschung/Pointe, hochwertiger Kinolook; nicht nur 'süß'. Gilt ab sofort für alle zukünftigen Shorts.
