@@ -203,3 +203,4 @@ Bezahltes Thumbnail-Tool erst nach der Testphase erwägen, und nur wenn die Zahl
 - Funktioniert gut: Flüssigkeiten & Cremes (Frosting-Spirale, Paint Pour). Durchgefallen: Kinetic-Sand schneiden (Würfel wächst nach), Seife hobeln (Locken vermehren/verformen sich).
 - Plan: 1 Clip/Tag ~19:00 (TikTok-Abendzeit), Tabelle Upload-Plan → Blatt "TikTok".
 - (23.12.) TikTok-Rhythmus laut Florian: 2 TikToks/Tag, ~09:00 und ~15:00 (leicht variieren), jedes Video eigene Caption. Upload-Plan: EIN Blatt "Upload-Plan" – YouTube oben (Zeilen 1–10), Zeile 11 leer, TikTok darunter (ab Zeile 12, eigene Kopfzeile), jeweils Spalten A–J.
+- (23.12.) Erzeugte Geräusche (text-to-sfx) für Latte Art/Tinte gefielen Florian nicht → stattdessen ruhige Lo-Fi-Musik (tiktok/music/Softly_Musik_1.wav, 60 s, 80 Cr., wiederverwendbar für weitere Clips in verschiedenen Ausschnitten).
