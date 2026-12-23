@@ -61,3 +61,4 @@
 - 23.12. 05:30: TikTok-Plan eingestellt: 9 Satisfying-Clips, 23.12. 09:04 (Farbe) bis 27.12. 08:56 (Seife), 2/Tag. Alte TikTok-Kopien der YouTube-Shorts dabei umgewidmet. Upload-Plan: TikTok in Spalten L–U, separates Blatt gelöscht. Erinnerung 27.12. 09:10.
 - 23.12. 05:42: Latte Art + Tinte auf Florians Wunsch gestrichen (Metricool-Posts als Entwurf geparkt, Zeilen im Upload-Plan gelöscht). TikTok jetzt 7 Clips; Lücken 24.12. 15:06 und 25.12. 09:02.
 - 23.12. 14:11: TikTok-Titelbilder per videoCoverMilliseconds gesetzt (Cupcake 8,5 s, Glasur 7 s, Sahne 8,5 s, Zen 5 s, Sand 2 s, Seife 1,5 s). Wirkt nur bei TikTok-Business-Konto.
+- 23.12. 21:30: YouTube heißt jetzt softlyanimated. Alle Wochenplanungs-Aufgaben deaktiviert. Neujahrs-Idee: 1/Tag 28.12.–01.01. + Feuerwerk 31.12. ~18:30; Format (Shorts oder Videos) offen, noch nichts erstellt.

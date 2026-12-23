@@ -204,3 +204,8 @@ Bezahltes Thumbnail-Tool erst nach der Testphase erwägen, und nur wenn die Zahl
 - Plan: 1 Clip/Tag ~19:00 (TikTok-Abendzeit), Tabelle Upload-Plan → Blatt "TikTok".
 - (23.12.) TikTok-Rhythmus laut Florian: 2 TikToks/Tag, ~09:00 und ~15:00 (leicht variieren), jedes Video eigene Caption. Upload-Plan: EIN Blatt "Upload-Plan" – YouTube oben (Zeilen 1–10), Zeile 11 leer, TikTok darunter (ab Zeile 12, eigene Kopfzeile), jeweils Spalten A–J.
 - (23.12.) Erzeugte Geräusche (text-to-sfx) für Latte Art/Tinte gefielen Florian nicht → stattdessen ruhige Lo-Fi-Musik (tiktok/music/Softly_Musik_1.wav, 60 s, 80 Cr., wiederverwendbar für weitere Clips in verschiedenen Ausschnitten).
+
+## 19. Stand 23.12.2026 (Florian)
+- YouTube-Kanal umbenannt in **softlyanimated** (TikTok ebenfalls @softlyanimated). Auf YouTube bleiben die Figuren Maple, Hoot, Fips, Pip.
+- ALLE automatischen Wochenplanungen sind beendet (KW53 + KW1 deaktiviert). Ab jetzt wird jede Woche gemeinsam mit Florian geplant – nichts mehr eigenständig erstellen/einplanen.
+- Neujahr 28.12.–01.01.: 1 YouTube-Beitrag pro Tag; Ausnahme Silvester 31.12. ~18:30 sanftes Feuerwerk erlaubt. Noch NICHTS erstellen – Florian entscheidet erst, ob Shorts oder längere Videos.
