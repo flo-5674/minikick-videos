@@ -210,3 +210,11 @@ Bezahltes Thumbnail-Tool erst nach der Testphase erwägen, und nur wenn die Zahl
 - ALLE automatischen Wochenplanungen sind beendet (KW53 + KW1 deaktiviert). Ab jetzt wird jede Woche gemeinsam mit Florian geplant – nichts mehr eigenständig erstellen/einplanen.
 - Neujahr 28.12.–01.01.: 1 YouTube-Beitrag pro Tag; Ausnahme Silvester 31.12. ~18:30 sanftes Feuerwerk erlaubt. Noch NICHTS erstellen – Florian entscheidet erst, ob Shorts oder längere Videos.
 - (23.12.) NEUE REGEL Florian: Alle Shorts sollen für ALLE Altersgruppen (Kinder, Jugendliche, Erwachsene) gleichermaßen spannend und unterhaltsam sein – mit Gag/Überraschung/Pointe, hochwertiger Kinolook; nicht nur 'süß'. Gilt ab sofort für alle zukünftigen Shorts.
+
+## 20. Credit-Sparregeln (23.12.2026, Florian: "besser haushalten")
+- Immer nur EINE Variante pro Video erzeugen; zweite nur, wenn die erste bei der Prüfung durchfällt.
+- Keine parallelen Alternativ-Versionen "zum Vergleichen" ohne Florians Ja.
+- Vor jeder Erstellung Kosten nennen; nichts auf Vorrat erstellen.
+- Kürzere Clips: TikTok 10 s (50 Cr.), YouTube 10–12 s statt 15 s.
+- Ton: vorhandene Musik (tiktok/music/Softly_Musik_1.wav) wiederverwenden statt neue Sounds zu generieren.
+- Wochenbudget bis Aufladung 19.01.2027: ca. 550 Credits/Woche (Stand 23.12.: 2.236 Cr.).
