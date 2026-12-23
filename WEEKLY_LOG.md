@@ -63,3 +63,4 @@
 - 23.12. 14:11: TikTok-Titelbilder per videoCoverMilliseconds gesetzt (Cupcake 8,5 s, Glasur 7 s, Sahne 8,5 s, Zen 5 s, Sand 2 s, Seife 1,5 s). Wirkt nur bei TikTok-Business-Konto.
 - 23.12. 21:30: YouTube heißt jetzt softlyanimated. Alle Wochenplanungs-Aufgaben deaktiviert. Neujahrs-Idee: 1/Tag 28.12.–01.01. + Feuerwerk 31.12. ~18:30; Format (Shorts oder Videos) offen, noch nichts erstellt.
 - 23.12. 22:00: Silvester-Short 31.12. erstellt (Pip leuchtet in Feuerwerksfarben, Vivix, 4 Varianten ~380 Cr.; ruhige Bank-Version verworfen: Kamera bewegt sich, Figuren tauschen Plätze; Variante b: zusätzlicher Mini-Frosch). An Florian zur Kontrolle, noch NICHT eingeplant.
+- 23.12. 22:30: TikTok Neujahr-Clips erstellt (6× Vivix ~300 Cr.): Honig 28., Gugelhupf 29., Soft-Ice 30., Wunderkerze 31. (Alternative Glitzer), Sonnenaufgang-Paint-Pour 01.01. An Florian zur Kontrolle, noch nicht eingeplant.
