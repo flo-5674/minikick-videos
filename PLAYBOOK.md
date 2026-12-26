@@ -219,3 +219,4 @@ Bezahltes Thumbnail-Tool erst nach der Testphase erwägen, und nur wenn die Zahl
 - Ton: vorhandene Musik (tiktok/music/Softly_Musik_1.wav) wiederverwenden statt neue Sounds zu generieren.
 - Wochenbudget bis Aufladung 19.01.2027: ca. 550 Credits/Woche (Stand 23.12.: 2.236 Cr.).
 - (23.12.) Text-Overlays sind für die Neujahrs-Serie erlaubt (Florian), Englisch, gesetzt mit engine/text_overlay.py (nie von der KI ins Bild generieren lassen).
+- (26.12.) YouTube-Kanal soll 'Maple's Little World' heißen (Florian schrieb 'Mapels little World' – Schreibweise bestätigen). TikTok bleibt softlyanimated. Künftige YouTube-Tags: mapleslittleworld statt softlyanimated. Maple soll in (fast) jedem YouTube-Video vorkommen.
