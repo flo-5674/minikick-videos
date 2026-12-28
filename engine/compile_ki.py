@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Wochenzusammenschnitt 16:9 aus ROHEN 9:16-KI-Clips (ohne Label): Clip mittig, unscharfer Hintergrund,
 kurze Blenden, ein KI-Label unten rechts, Ton normalisiert.
-Aufruf: python3 compile_ki.py out.mp4 roh1.mp4 roh2.mp4 ..."""
+Aufruf: python3 compile_ki.py out.mp4 roh1.mp4 roh2.mp4 ...
+NOLABEL=1 wenn die Clips schon fertig sind (KI-Label + Overlays drin), dann kein zweites Label."""
 import sys, subprocess, os, tempfile
 out, clips = sys.argv[1], sys.argv[2:]
 font = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "fonts", "Poppins-Bold.ttf")
@@ -23,7 +24,8 @@ cat = os.path.join(tmp, "cat.mp4")
 subprocess.run(["ffmpeg","-y","-loglevel","error","-f","concat","-safe","0","-i",lst,"-c","copy",cat],check=True)
 lab = (f"drawtext=fontfile='{font}':text='KI-generiert':fontcolor=white:fontsize=30:"
        "shadowcolor=black@0.55:shadowx=2:shadowy=2:x=w-tw-36:y=h-th-28")
-subprocess.run(["ffmpeg","-y","-loglevel","error","-i",cat,"-vf",lab,"-c:v","libx264","-preset","veryfast","-crf","20",
+vf_args = [] if os.environ.get("NOLABEL") else ["-vf",lab]
+subprocess.run(["ffmpeg","-y","-loglevel","error","-i",cat,*vf_args,"-c:v","libx264","-preset","veryfast","-crf","20",
                 "-pix_fmt","yuv420p","-af","loudnorm=I=-16:TP=-2,alimiter=limit=0.8:level=false","-c:a","aac","-b:a","160k",
                 "-movflags","+faststart",out],check=True)
 print("ok", out)
