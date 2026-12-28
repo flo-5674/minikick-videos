@@ -228,3 +228,6 @@ Bezahltes Thumbnail-Tool erst nach der Testphase erwägen, und nur wenn die Zahl
 
 ## Upload-Plan Layout (ab 28.12.)
 EINE Tabelle A1:J: Datum | Uhrzeit YouTube | Uhrzeit TikTok | Plattform (Dropdown: YouTube + TikTok lila / nur YouTube rot / nur TikTok blau) | Format | Titel | Inhalt · Figuren | Credits | Status | Notiz. TikTok-Zeit = YT + 3 Min. Wochenzusammenschnitte = nur YouTube. Credit-Box L1:M2. Aufraeum-Task angepasst.
+
+## Samstags-Zusammenschnitt (ab 28.12.)
+Nur die Mini-Story der Woche (keine Fueller, keine Zaehl-/Weihnachtsclips), aus den fertigen Clips: NOLABEL=1 python3 engine/compile_ki.py out.mp4 clip1 clip2 ... Auf YouTube (type video, 9:00) UND TikTok (9:03).
