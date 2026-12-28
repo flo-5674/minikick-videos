@@ -74,3 +74,4 @@
 
 - 28.12. 22:23: Feuerwerk-Short auch auf TikTok, 31.12. 16:00 (Metricool id 490871163, uuid 5663519695555677277, Cover 11 s). Upload-Plan Zeile 18 (rev 30). Florian hat alle Satisfying-TikToks selbst geloescht, TikTok = nur noch Mini-Storys.
 - 28.12. 22:26: Upload-Plan auf eine Tabelle umgebaut (rev 31), Aufraeum-Task-Prompt angepasst.
+- 28.12. 22:40: Reset 1–3 nach Florians Kritik neu generiert (225 Cr., ~1.541 frei): Poster-Reihe, Giesskanne innen, Abhaken + erwachseneres Lachen. Gleiche Overlays/Timing, _v2-Dateien. Hinweis: KI baut Raum neu; Teil 3 Kamera zoomt ab 8 s, Doppelhaken auf pinkem Zettel. Alte Rohclips in raw/old.
