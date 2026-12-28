@@ -73,3 +73,4 @@
 - 28.12. 22:20: TikTok übernimmt ab jetzt die Mini-Storys (wie YouTube). Satisfying-TikToks 29.12.–01.01. als Entwurf geparkt; TikTok-Platzhalter (Thema offen/Best of) aus dem Plan gelöscht. TikTok: Part 1/3 28.12. 22:19, Part 2/3 30.12. 10:16, Part 3/3 01.01. 11:07 (Zeiten aus Florians Plan). Reset 1–3 auf TikTok noch offen (warten auf Freigabe).
 
 - 28.12. 22:23: Feuerwerk-Short auch auf TikTok, 31.12. 16:00 (Metricool id 490871163, uuid 5663519695555677277, Cover 11 s). Upload-Plan Zeile 18 (rev 30). Florian hat alle Satisfying-TikToks selbst geloescht, TikTok = nur noch Mini-Storys.
+- 28.12. 22:26: Upload-Plan auf eine Tabelle umgebaut (rev 31), Aufraeum-Task-Prompt angepasst.

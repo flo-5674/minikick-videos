@@ -225,3 +225,6 @@ Bezahltes Thumbnail-Tool erst nach der Testphase erwägen, und nur wenn die Zahl
 - (28.12.) ÄNDERUNG madeForKids: Florian will keine Kinder-Markierung mehr. Ab sofort madeForKids=false für alle neuen YouTube-Videos – Voraussetzung: Inhalte bleiben auf Jugendliche/Erwachsene ausgerichtet (All-Ages-Themen, erwachsene Texte, Alltags-/Lebensthemen), keine reinen Kleinkind-Formate (Zählen 1–5, Tierlaute raten). Umgestellt: Part 2/3 (30.12.), Feuerwerk (31.12.), Part 3/3 (01.01.). Damit sind Kommentare bei neuen Videos möglich.
 - (28.12.) Mini-Storys (Serien) laufen ab jetzt AUCH auf TikTok (gleiche Datei, 0 Credits, ~gleiche Uhrzeit wie YouTube + 3 Min.). Between the Years 1–3 auf TikTok eingeplant (29.12. 10:04, 30.12. 10:16, 01.01. 11:07).
 - (28.12.) TikTok @softlyanimated zeigt ab jetzt die gleichen Mini-Storys wie YouTube (jeweils ein paar Minuten später), keine Satisfying-Clips mehr.
+
+## Upload-Plan Layout (ab 28.12.)
+EINE Tabelle A1:J: Datum | Uhrzeit YouTube | Uhrzeit TikTok | Plattform (Dropdown: YouTube + TikTok lila / nur YouTube rot / nur TikTok blau) | Format | Titel | Inhalt · Figuren | Credits | Status | Notiz. TikTok-Zeit = YT + 3 Min. Wochenzusammenschnitte = nur YouTube. Credit-Box L1:M2. Aufraeum-Task angepasst.
