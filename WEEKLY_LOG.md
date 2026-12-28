@@ -78,3 +78,4 @@
 - 28.12. 22:40: Reset v2 freigegeben + eingeplant (commit 5dad72e). YT: 04.01 10:09 (490901431), 06.01 09:56 (490901472), 08.01 10:11 (490901506), madeForKids false. TikTok: 04.01 10:12 (490901530), 06.01 09:59 (490901557), 08.01 10:14 (490901579). Plan rev 56, Credits 1541. Florian hat im Plan Spalten getauscht: F=Notiz, G=Titel, J=Inhalt.
 - 28.12. 23:08: Zusammenschnitte nur Ministorys (Florian): 3 = BtY 1-3 + Feuerwerk, 4 = Reset 1-3 v2. Warten auf Freigabe.
 - 28.12. 23:13: Zusammenschnitte eingeplant (b62ca6a): ZS3 YT 02.01 9:00 (490952210, type video), TikTok 9:03 (490952280); ZS4 YT 09.01 9:00 (490952247), TikTok 9:03 (490952303). Neue Regel: Samstags-Zusammenschnitt = nur die Mini-Story der Woche, auf YouTube + TikTok. Plan rev 57.
+- 28.12. 23:20: Thumbnails 1280x720 fuer ZS3/ZS4 (engine/thumb_ministory.py, aus Standbildern, 0 Cr.) an Florian; er laedt sie selbst hoch.
