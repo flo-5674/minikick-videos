@@ -221,3 +221,4 @@ Bezahltes Thumbnail-Tool erst nach der Testphase erwägen, und nur wenn die Zahl
 - (23.12.) Text-Overlays sind für die Neujahrs-Serie erlaubt (Florian), Englisch, gesetzt mit engine/text_overlay.py (nie von der KI ins Bild generieren lassen).
 - (26.12.) YouTube-Kanal soll 'Maple's Little World' heißen (Florian schrieb 'Mapels little World' – Schreibweise bestätigen). TikTok bleibt softlyanimated. Künftige YouTube-Tags: mapleslittleworld statt softlyanimated. Maple soll in (fast) jedem YouTube-Video vorkommen.
 - (27.12.) Geplante Aufgabe 'Upload-Plan täglich aufräumen' (trig_01KkjYfm2nXVjFW3VLBT3VJ4), täglich 20:47 Berlin: löscht veröffentlichte Zeilen (Abgleich Datum+Uhrzeit+Netzwerk mit Metricool PUBLISHED).
+- (28.12.) NEUE REGEL Florian: Neue YouTube-Uploads NICHT mehr als 'Für Kinder' markieren (madeForKids=false). Florian entscheidet und setzt die Zielgruppe selbst in YouTube Studio. Inhalte bleiben für alle Altersgruppen.
