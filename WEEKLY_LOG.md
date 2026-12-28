@@ -69,3 +69,4 @@
 - 23.12. 22:45: YouTube-Mini-Serie 'Zwischen den Jahren' Teil 1–3 erstellt (je 1 Version, 225 Cr.), englische Text-Overlays (engine/text_overlay.py). Teil 3: Fips meist von hinten – Neuversuch angeboten. Noch nicht eingeplant.
 - 23.12. 22:37: Serie eingeplant: Teil 1 28.12. 10:07, Teil 2 30.12. 10:13, Teil 3 01.01. 11:04. Credits jetzt 2.011.
 - 26.12. 22:00: Logo 'Maple's Little World' (Maple-Kopf, rund) erstellt (20 Cr.): branding/maple/. Wasserzeichen 150 px, 70 % Deckkraft, oben links (overlay=40:60 bei 1080x1920). Noch nicht in Videos eingebaut.
+- 28.12. 22:20: New-Year-Reset-Serie 1–3 (04./06./08.01.) erstellt, je 1 Version (225 Cr.), Maple; zeitgesteuerte EN-Overlays mit engine/text_overlay_seq.py (Banner + 3 Textphasen, Kontur für Lesbarkeit; keine Sonderzeichen wie → – Font kennt sie nicht). Noch nicht eingeplant.
