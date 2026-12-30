@@ -99,3 +99,4 @@ Learning: Vivix haelt die Kamera nur statisch, solange die Figur nicht weit laeu
 - 30.12. 17:15: Teil 1 v11: Waldatmosphaere nochmal 70% leiser (volume=-8.5dB statt 2dB), Rest gleich. Endmix ca. -30 LUFS.
 - 30.12. 17:18: Waldatmosphaere nochmal 60% leiser (volume=-16.5dB).
 - 30.12. 17:22: Waldatmosphaere nochmal 80% leiser (volume=-30.5dB).
+- 30.12. 17:25: Teil 1 v11 offiziell Basis/Vorlage fuer Teile 2-6 -> PLAYBOOK §22.

@@ -243,3 +243,13 @@ Jedes neue Projekt bringt mindestens EINE kleine Verbesserung/Experiment (Schnit
 - Ende: engine/tbc_freeze.py (Freeze + Sepia + Pfeil "TO BE CONTINUED").
 - Serien-Ende Locked Box: Stil I Schatzkarten-Pfad, engine/tbc_map.py --at <Zeit> --hold 3.8 (vor ki_finish).
 - Locked Box Ton-Regel (Florian 30.12.): Geraeusche nur ganz leise, Endmix ca. -28 LUFS (nach ki_finish volume=-11dB).
+
+## §22 Vorlage "The Locked Box" (Basis = Teil 1 v11, Florian 30.12.)
+Datei: videos/lockedbox/KI_LockedBox_Teil1_v11.mp4 (23,5 s). Aufbau fuer jeden Teil:
+1. Einstieg (~6 s): feste Kamera, Figur kommt ins Bild / wundert sich. Banner "PART X/6" nur 0-1,6 s, Hook-Text oben 0,2-3,2 s (text_overlay_story.py).
+2. Weiche Blende 0,4 s in die Haupthandlung: EIN durchgehender Clip, feste Kamera ("STATIC TRIPOD SHOT"), Figur bleibt an einem Ort, keine langen Laufwege.
+3. Schnitt in der Bewegung (kein Zoom) auf die Nahaufnahme des Hinweises: leeres Requisit per Nano Banana, Zeichnung + Handschrift (Caveat) selbst aufsetzen.
+4. Ende: engine/tbc_map.py (Freeze, warm/leicht entsaettigt, Schatzkarten-Pfad + rotes X, "To be continued..."), STILL, kein Sound.
+Ton: Clip-Ton -6 dB mit Crossfades; Waldatmosphaere forest_ambience.wav mit volume=-30.5dB (fast unhoerbar); nach ki_finish volume=-11dB -> Endmix ca. -32 LUFS.
+Prompt-Regeln: Deckel/Oeffnen der Box nie erwaehnen; Box als "fixed prop"; Box-Referenz box_ref.png (resource As89p04oT50WJtni97tw).
+Kosten Teil 1 gesamt ca. 590 Cr. (viele Versuche); Ziel fuer Folgeteile: 2 Clips + 1 Standbild = ca. 115-170 Cr.
