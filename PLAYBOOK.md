@@ -242,3 +242,4 @@ Jedes neue Projekt bringt mindestens EINE kleine Verbesserung/Experiment (Schnit
 - Insert-Shots aus Standbildern (Zoom) retten Clips und kosten 0 Credits.
 - Ende: engine/tbc_freeze.py (Freeze + Sepia + Pfeil "TO BE CONTINUED").
 - Serien-Ende Locked Box: Stil I Schatzkarten-Pfad, engine/tbc_map.py --at <Zeit> --hold 3.8 (vor ki_finish).
+- Locked Box Ton-Regel (Florian 30.12.): Geraeusche nur ganz leise, Endmix ca. -28 LUFS (nach ki_finish volume=-11dB).
