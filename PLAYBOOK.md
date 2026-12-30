@@ -234,3 +234,10 @@ Nur die Mini-Story der Woche (keine Fueller, keine Zaehl-/Weihnachtsclips), aus 
 
 ## §21 Weiterentwicklung (Florian 30.12.)
 Jedes neue Projekt bringt mindestens EINE kleine Verbesserung/Experiment (Schnitt, Effekte, Trends, Hook, Sound, Text). Vorher kurz ankuendigen, nachher festhalten, was funktioniert hat. Kostenlose Nachbearbeitung (ffmpeg) bevorzugen; Credit-Experimente nur mit Ansage und im Wochenbudget.
+
+## Learnings Locked Box (30.12.)
+- Vivix baut bei 15 s gern Ueberblendungen/Schnitte ein -> immer Frame fuer Frame pruefen.
+- "tries to lift the lid" -> Modell oeffnet die Box trotz Schloss. Deckel-Aktionen vermeiden.
+- Lesbarer Text auf Requisiten: leeres Requisit generieren, Text/Zeichnung selbst per PIL+Perspektive aufsetzen (Font Caveat).
+- Insert-Shots aus Standbildern (Zoom) retten Clips und kosten 0 Credits.
+- Ende: engine/tbc_freeze.py (Freeze + Sepia + Pfeil "TO BE CONTINUED").
