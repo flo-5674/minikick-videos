@@ -93,3 +93,4 @@
 Learning: Vivix haelt die Kamera nur statisch, solange die Figur nicht weit laeuft. Umkreisen -> Kamera folgt. Fuer statische Requisiten: kurze Wege, Figur bleibt im Bild.
 - 30.12. 16:45: Teil 1 v9 (24 s): weiche Uebergaenge (xfade 0,4 s), Zoom auf den Zettel vor der Nahaufnahme, Clip-Ton gedaempft + Crossfades, leise Waldatmosphaere (text-to-sfx 15 s, 17 Cr., forest_ambience.wav, geloopt) mit Ausblenden im Ende. Credits ~1.044.
 - 30.12. 16:50: v9 aktualisiert: Waldatmosphaere 12 dB leiser (volume=9dB statt 21dB auf forest_ambience.wav).
+- 30.12. 17:00: Teil 1 v10 (27 s): neuer durchgehender Clip "Antippen + Zettel nehmen + lesen" (Vivix 15 s statisch, 75 Cr., raw/v10_tapnote.mp4, Box blieb zu, Kamera stand). Aufbau: Tuer/Umschauen (v8_clipA 0-6,6) -> Blende -> v10_tapnote mit Zoom auf Zettel -> Nahaufnahme -> Schatzkarten-Ende. Waldatmosphaere nochmal leiser (volume=2dB). Credits ~970.
