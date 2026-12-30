@@ -86,3 +86,4 @@
 - 30.12. 15:45: Teil 1 v3: Freeze-Ende nach Florians Vorgabe (langsamer Sepia-Uebergang 1,4 s, hoher Kontrast, Filmkorn, Retro-Pfeil "To Be Continued" kursiv, doppelte Kontur). 0 Credits.
 - 30.12. 16:00: Teil 1 v4 (22 s): Ende = Nahaufnahme Maples ueberraschtes Gesicht (Nano Banana 20 Cr., face_surprised.png, schneller Push-in) -> Freeze, Look "warm" (leicht entsaettigt, warmes Licht, wenig Korn), Pfeil blendet ein und springt mit Federeffekt rein. tbc_freeze.py: --look warm|sepia. Credits ~1.216.
 - 30.12. 16:10: Teil 1 v5 = v3-Basis + neues Ende Stil I "Schatzkarten-Pfad" (engine/tbc_map.py: Freeze, warm/leicht entsaettigt, Pfad zeichnet sich, rotes X ploppt, Text blendet ein, sanftes Glockenspiel). Florian waehlte I aus 9 Vorschauen (TBC_Stile_Vorschau_1-3). 0 Credits.
+- 30.12. 16:15: Teil 1 v5 aktualisiert: To-be-continued-Ende ohne Sound (Florian). tbc_map.py Standard --sound none.

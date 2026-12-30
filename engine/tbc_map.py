@@ -2,7 +2,7 @@
 """'To be continued' ending, treasure-map style (series 'The Locked Box').
 Video plays until --at, then freezes. Over --hold seconds: the frame warms up and desaturates slightly,
 a dark gradient rises at the bottom, a dashed treasure-map trail draws itself left to right, a red X pops
-in at its end and 'To be continued...' fades in above. A soft chime replaces the original sound.
+in at its end and 'To be continued...' fades in above. Default: silent ending (--sound chime for a soft chime).
 Usage: python3 engine/tbc_map.py in.mp4 out.mp4 --at 17.0 --hold 3.8
 """
 import argparse, subprocess, tempfile, os, math
@@ -12,6 +12,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance
 p = argparse.ArgumentParser(); p.add_argument("inp"); p.add_argument("out")
 p.add_argument("--at", type=float, required=True); p.add_argument("--hold", type=float, default=3.8)
 p.add_argument("--text", default="To be continued...")
+p.add_argument("--sound", default="none", choices=["none","chime"])
 a = p.parse_args()
 W, H, FPS = 1080, 1920, 24
 LORA = "/usr/share/fonts/truetype/google-fonts/Lora-Italic-Variable.ttf"
@@ -73,8 +74,9 @@ seg = os.path.join(tmp, "seg.mp4")
 # soft chime: two sine notes with decay + gentle shimmer when the X appears
 chime = ("0.22*sin(2*PI*659*t)*exp(-2.2*t)+0.16*sin(2*PI*988*t)*exp(-2.6*t)"
          f"+if(gt(t,2.0),0.20*sin(2*PI*1319*(t-2.0))*exp(-4*(t-2.0))+0.12*sin(2*PI*1760*(t-2.0))*exp(-5*(t-2.0)),0)")
+asrc = f"aevalsrc='{chime}':s=44100:d={a.hold}" if a.sound == "chime" else f"anullsrc=r=44100:cl=stereo:d={a.hold}"
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-framerate", str(FPS), "-i", os.path.join(fdir, "%04d.png"),
-                "-f", "lavfi", "-i", f"aevalsrc='{chime}':s=44100:d={a.hold}",
+                "-f", "lavfi", "-i", asrc,
                 "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", "-ac", "2",
                 "-c:a", "aac", "-b:a", "192k", "-shortest", seg], check=True)
 fc = (f"[0:v]trim=0:{a.at},setpts=PTS-STARTPTS,scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1,fps={FPS},format=yuv420p[m];"
