@@ -89,3 +89,5 @@
 - 30.12. 16:15: Teil 1 v5 aktualisiert: To-be-continued-Ende ohne Sound (Florian). tbc_map.py Standard --sound none.
 - 30.12. 16:20: Teil 1 v6 (29 s): neue Szene Maple nimmt Zettel unter der Schnur hervor, faltet auf, liest (Vivix 8 s, ~40 Cr., Box blieb zu - Prompt ohne Deckel funktioniert). Reihenfolge: Clip A -> Zettel-Szene -> Zettel-Nahaufnahme -> Schatzkarten-Ende (still).
 - 30.12. 16:25: Teil 1 v7 (27 s): Kamerafahrt in Clip A 8,6-10,0 s rausgeschnitten (harter Schnitt Totale -> naeher), 0 Cr.
+- 30.12. 16:35: Neuer Clip A "Stativ, Maple umkreist Box" (75 Cr.): Kamera 0-6,2 s statisch, danach folgt sie Maple trotzdem (Modellgrenze bei Laufwegen). v8 = neuer Clip 0-6,2 + alter Clip A 10-15 (Antippen) + Zettel-Szene + Nahaufnahme + Schatzkarten-Ende, 25 s. Credits ~1.100.
+Learning: Vivix haelt die Kamera nur statisch, solange die Figur nicht weit laeuft. Umkreisen -> Kamera folgt. Fuer statische Requisiten: kurze Wege, Figur bleibt im Bild.
