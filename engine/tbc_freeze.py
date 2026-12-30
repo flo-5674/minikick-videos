@@ -11,7 +11,8 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 p = argparse.ArgumentParser(); p.add_argument("inp"); p.add_argument("out")
 p.add_argument("--at", type=float, required=True); p.add_argument("--hold", type=float, default=3.0)
 p.add_argument("--text", default="To Be Continued")
-p.add_argument("--fade", type=float, default=1.4)
+p.add_argument("--fade", type=float, default=1.2)
+p.add_argument("--look", default="warm", choices=["warm","sepia"])
 a = p.parse_args()
 W, H = 1080, 1920
 FB = "/usr/share/fonts/truetype/google-fonts/Poppins-BoldItalic.ttf"
@@ -47,12 +48,17 @@ subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i",
                 "-ac", "2", sfx], check=True)
 
 ax_end, ay = 40, H - 420
+LOOKS = {
+    "warm": f"eq=saturation=0.55:contrast=1.08:brightness=0.01,colorbalance=rs=0.10:gs=0.03:bs=-0.10:rm=0.06:bm=-0.06,noise=alls=5:allf=t,vignette=PI/5",
+    "sepia": f"colorchannelmixer=.43:.80:.20:0:.36:.70:.17:0:.24:.47:.11,eq=contrast=1.22:brightness=-0.07:saturation=1.1:gamma=0.92,noise=alls=14:allf=t,vignette=PI/4",
+}
+T0 = a.fade * 0.7
 fc = (f"[0:v]trim=0:{a.at},setpts=PTS-STARTPTS,scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1,fps=24,format=yuv420p[main];"
       f"[1:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1,fps=24,format=yuv420p,split[f1][f2];"
-      f"[f2]colorchannelmixer=.43:.80:.20:0:.36:.70:.17:0:.24:.47:.11,eq=contrast=1.22:brightness=-0.07:saturation=1.1:gamma=0.92,"
-      f"noise=alls=14:allf=t,vignette=PI/4,format=yuva420p,fade=t=in:st=0:d={a.fade}:alpha=1[sep];"
+      f"[f2]{LOOKS[a.look]},format=yuva420p,fade=t=in:st=0:d={a.fade}:alpha=1[sep];"
       f"[f1][sep]overlay=0:0[fz];"
-      f"[fz][2:v]overlay=x='if(lt(t,{a.fade*0.6}),-w,min({ax_end},-w+(t-{a.fade*0.6})*{(art.width + ax_end) / 0.3}))':y={ay}:format=auto[frz];"
+      f"[2:v]format=rgba,fade=t=in:st={T0}:d=0.18:alpha=1[arw];"
+      f"[fz][arw]overlay=x={ax_end}:y='{ay}-if(lt(t,{T0}),0,70*exp(-7*(t-{T0}))*cos(14*(t-{T0})))':format=auto[frz];"
       f"[0:a]atrim=0:{a.at},asetpts=PTS-STARTPTS,aresample=44100,aformat=channel_layouts=stereo,afade=t=out:st={max(a.at - 0.08, 0)}:d=0.08[ma];"
       f"[3:a]aresample=44100,aformat=channel_layouts=stereo[sa];"
       f"[main][ma][frz][sa]concat=n=2:v=1:a=1[v][au]")
