@@ -88,3 +88,4 @@
 - 30.12. 16:10: Teil 1 v5 = v3-Basis + neues Ende Stil I "Schatzkarten-Pfad" (engine/tbc_map.py: Freeze, warm/leicht entsaettigt, Pfad zeichnet sich, rotes X ploppt, Text blendet ein, sanftes Glockenspiel). Florian waehlte I aus 9 Vorschauen (TBC_Stile_Vorschau_1-3). 0 Credits.
 - 30.12. 16:15: Teil 1 v5 aktualisiert: To-be-continued-Ende ohne Sound (Florian). tbc_map.py Standard --sound none.
 - 30.12. 16:20: Teil 1 v6 (29 s): neue Szene Maple nimmt Zettel unter der Schnur hervor, faltet auf, liest (Vivix 8 s, ~40 Cr., Box blieb zu - Prompt ohne Deckel funktioniert). Reihenfolge: Clip A -> Zettel-Szene -> Zettel-Nahaufnahme -> Schatzkarten-Ende (still).
+- 30.12. 16:25: Teil 1 v7 (27 s): Kamerafahrt in Clip A 8,6-10,0 s rausgeschnitten (harter Schnitt Totale -> naeher), 0 Cr.
