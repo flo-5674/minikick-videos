@@ -91,3 +91,4 @@
 - 30.12. 16:25: Teil 1 v7 (27 s): Kamerafahrt in Clip A 8,6-10,0 s rausgeschnitten (harter Schnitt Totale -> naeher), 0 Cr.
 - 30.12. 16:35: Neuer Clip A "Stativ, Maple umkreist Box" (75 Cr.): Kamera 0-6,2 s statisch, danach folgt sie Maple trotzdem (Modellgrenze bei Laufwegen). v8 = neuer Clip 0-6,2 + alter Clip A 10-15 (Antippen) + Zettel-Szene + Nahaufnahme + Schatzkarten-Ende, 25 s. Credits ~1.100.
 Learning: Vivix haelt die Kamera nur statisch, solange die Figur nicht weit laeuft. Umkreisen -> Kamera folgt. Fuer statische Requisiten: kurze Wege, Figur bleibt im Bild.
+- 30.12. 16:45: Teil 1 v9 (24 s): weiche Uebergaenge (xfade 0,4 s), Zoom auf den Zettel vor der Nahaufnahme, Clip-Ton gedaempft + Crossfades, leise Waldatmosphaere (text-to-sfx 15 s, 17 Cr., forest_ambience.wav, geloopt) mit Ausblenden im Ende. Credits ~1.044.
