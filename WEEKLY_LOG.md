@@ -97,3 +97,4 @@ Learning: Vivix haelt die Kamera nur statisch, solange die Figur nicht weit laeu
 - 30.12. 17:05: Teil 1 v11 (23,5 s): Zoom ersetzt durch Schnitt in der Bewegung (bei 11,5 s im tapnote-Clip, als Maple den Zettel hochhebt) direkt auf die Nahaufnahme. 0 Cr.
 - 30.12. 17:10: Teil 1 v11 FINAL (Florian: "Video ist perfekt"). Gesamtton auf ca. -28 LUFS abgesenkt (nur leise Geraeusche). Vorlage fuer Teile 2-6: Ton leise (~-28 LUFS), Waldatmosphaere volume=-8.5dB, Schnitt in der Bewegung, Schatzkarten-Ende still.
 - 30.12. 17:15: Teil 1 v11: Waldatmosphaere nochmal 70% leiser (volume=-8.5dB statt 2dB), Rest gleich. Endmix ca. -30 LUFS.
+- 30.12. 17:18: Waldatmosphaere nochmal 60% leiser (volume=-16.5dB).
