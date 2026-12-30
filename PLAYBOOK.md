@@ -231,3 +231,6 @@ EINE Tabelle A1:J: Datum | Uhrzeit YouTube | Uhrzeit TikTok | Plattform (Dropdow
 
 ## Samstags-Zusammenschnitt (ab 28.12.)
 Nur die Mini-Story der Woche (keine Fueller, keine Zaehl-/Weihnachtsclips), aus den fertigen Clips: NOLABEL=1 python3 engine/compile_ki.py out.mp4 clip1 clip2 ... Auf YouTube (type video, 9:00) UND TikTok (9:03).
+
+## §21 Weiterentwicklung (Florian 30.12.)
+Jedes neue Projekt bringt mindestens EINE kleine Verbesserung/Experiment (Schnitt, Effekte, Trends, Hook, Sound, Text). Vorher kurz ankuendigen, nachher festhalten, was funktioniert hat. Kostenlose Nachbearbeitung (ffmpeg) bevorzugen; Credit-Experimente nur mit Ansage und im Wochenbudget.
