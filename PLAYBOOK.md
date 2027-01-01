@@ -253,3 +253,12 @@ Datei: videos/lockedbox/KI_LockedBox_Teil1_v11.mp4 (23,5 s). Aufbau fuer jeden T
 Ton: Clip-Ton -6 dB mit Crossfades; Waldatmosphaere forest_ambience.wav mit volume=-30.5dB (fast unhoerbar); nach ki_finish volume=-11dB -> Endmix ca. -32 LUFS.
 Prompt-Regeln: Deckel/Oeffnen der Box nie erwaehnen; Box als "fixed prop"; Box-Referenz box_ref.png (resource As89p04oT50WJtni97tw).
 Kosten Teil 1 gesamt ca. 590 Cr. (viele Versuche); Ziel fuer Folgeteile: 2 Clips + 1 Standbild = ca. 115-170 Cr.
+
+## §23 Learnings aus "Why Your Shorts Get Stuck at 1K Views" (Tested for Creators, 01.01.2027)
+- Format/Kanal erklaert den Grossteil der Views -> EIN wiedererkennbares Format (Maples Mini-Story-Serien) durchziehen, nur Twist/Thema variieren.
+- Stillstand bei ~1K = schwaches erstes Bild (Swipe im Testpublikum). Premisse muss im ERSTEN Frame klar sein.
+- Mute-Test: ohne Ton/Text muss die Situation verstaendlich sein (passt zu "keine Sprache").
+- Staerksten Moment zuerst, Kontext danach.
+- Posting-Zeit/Tag/Frequenz fast egal -> nicht daran herumoptimieren.
+- Kanal-Norm: Median der letzten 20 Shorts; Hits = >=3x Median -> deren Anfang/Thema/Twist analysieren.
+- Erst nach 20-30 Shorts ohne Durchbruch das FORMAT wechseln, nicht den Zeitplan.

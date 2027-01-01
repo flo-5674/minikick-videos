@@ -100,3 +100,4 @@ Learning: Vivix haelt die Kamera nur statisch, solange die Figur nicht weit laeu
 - 30.12. 17:18: Waldatmosphaere nochmal 60% leiser (volume=-16.5dB).
 - 30.12. 17:22: Waldatmosphaere nochmal 80% leiser (volume=-30.5dB).
 - 30.12. 17:25: Teil 1 v11 offiziell Basis/Vorlage fuer Teile 2-6 -> PLAYBOOK §22.
+- 01.01. 16:45: Video "Why Your Shorts Get Stuck at 1K Views" ausgewertet (ueber Transkript-Zusammenfassung, Video selbst nicht abrufbar) -> PLAYBOOK §23.
