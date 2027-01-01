@@ -103,3 +103,4 @@ Learning: Vivix haelt die Kamera nur statisch, solange die Figur nicht weit laeu
 - 01.01. 16:45: Video "Why Your Shorts Get Stuck at 1K Views" ausgewertet (ueber Transkript-Zusammenfassung, Video selbst nicht abrufbar) -> PLAYBOOK §23.
 - 01.01. 17:30: Teil 1 v12 (22 s) nach Video-Learnings: Start mit Nahaufnahme Box+Schloss (Zoom-out in 1,3 s), Tuer-Teil gekuerzt (0-5 s), Label "CLUE 1/6" auf Zettel bis Ende. 0 Cr.
 - 01.01. 19:10: Florian: Locked-Box-Serie gestrichen, Fokus auf Zeitschleife. "Maple's Monday Loop" produziert (42,6 s): Schlafzimmer-Referenz + Wecker-Standbild (Nano Banana 2x20), 6 Vivix-Clips a 8 s (6x40), Wecker-Anzeige MON/TUE selbst gerendert, Crash-Zoom+Piepen auf Wecker, Zurueckspul-Effekt zwischen Loops, Farben pro Loop grauer, Loop 6 warm. videos/mondayloop/build_loop.py.
+- 01.01. 18:50: Florian: keine Videos mehr ueber Metricool hochladen.

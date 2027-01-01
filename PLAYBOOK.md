@@ -278,3 +278,6 @@ Ergaenzung §23 (Video komplett angeschaut 01.01., Bildschirmaufnahme + Transkri
 - Musik + Erzaehlrhythmus verbinden Einzelclips zu einem Film. Audiospuren ueberlappen, Fades gegen Knackser.
 - Wert fuer Zuschauer: Geschichte mit Botschaft (z. B. "anders sein ist nicht gefaehrlich").
 - Modell-Preise bei OpenArt (01.01.): MAGI-2 30 s = 1.800 Cr., Wan 3.0 30 s 720p = 1.200 Cr. -> fuer uns zu teuer, Vivix W1 bleibt Standard (~5 Cr./s bei 720p).
+
+## §25 Kein Metricool mehr (Florian 01.01.2027)
+Ab sofort KEINE neuen Videos ueber Metricool hochladen/einplanen. Florian laedt selbst hoch. Bereits geplante Posts: siehe WEEKLY_LOG (Entscheidung offen).
