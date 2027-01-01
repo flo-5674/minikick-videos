@@ -101,3 +101,4 @@ Learning: Vivix haelt die Kamera nur statisch, solange die Figur nicht weit laeu
 - 30.12. 17:22: Waldatmosphaere nochmal 80% leiser (volume=-30.5dB).
 - 30.12. 17:25: Teil 1 v11 offiziell Basis/Vorlage fuer Teile 2-6 -> PLAYBOOK §22.
 - 01.01. 16:45: Video "Why Your Shorts Get Stuck at 1K Views" ausgewertet (ueber Transkript-Zusammenfassung, Video selbst nicht abrufbar) -> PLAYBOOK §23.
+- 01.01. 17:30: Teil 1 v12 (22 s) nach Video-Learnings: Start mit Nahaufnahme Box+Schloss (Zoom-out in 1,3 s), Tuer-Teil gekuerzt (0-5 s), Label "CLUE 1/6" auf Zettel bis Ende. 0 Cr.
