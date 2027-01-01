@@ -262,3 +262,10 @@ Kosten Teil 1 gesamt ca. 590 Cr. (viele Versuche); Ziel fuer Folgeteile: 2 Clips
 - Posting-Zeit/Tag/Frequenz fast egal -> nicht daran herumoptimieren.
 - Kanal-Norm: Median der letzten 20 Shorts; Hits = >=3x Median -> deren Anfang/Thema/Twist analysieren.
 - Erst nach 20-30 Shorts ohne Durchbruch das FORMAT wechseln, nicht den Zeitplan.
+Ergaenzung §23 (Video komplett angeschaut 01.01., Bildschirmaufnahme + Transkript):
+- Gewinner-Formate sind in 1 Sekunde verstaendlich (z. B. "Stadt mit einer seltsamen Regel", "3D-Sketch mit einem klaren Witz"). Unser Format-Satz: "Maple und Freunde loesen kleine Raetsel - jede Folge ein Hinweis."
+- Laenge: so lang wie die Story braucht, keine Sekunde laenger (35-60 s war sogar leicht schlechter).
+- Nach einem Hit: naechste 5 Shorts im gleichen Format/Art Idee, neuer Twist.
+- YouTube bezahlt keinen massenproduzierten Template-Content -> eigene Figuren/Ideen (Maple & Co.), nichts nachbauen.
+- Lange Videos sind laut Video der sicherere Verdienstweg (kein 10-Mio-Shorts-Limit) -> Samstags-Zusammenschnitte beibehalten.
+- Produktionsstil des Videos: ein Gedanke pro Bild, grosse fette Schrift, Schnitt alle 3-5 s, Kapitel-Leiste unten, Hook = Gegenueberstellung (279 vs 1,5 Mio Views).
