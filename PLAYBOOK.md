@@ -281,3 +281,11 @@ Ergaenzung §23 (Video komplett angeschaut 01.01., Bildschirmaufnahme + Transkri
 
 ## §25 Kein Metricool mehr (Florian 01.01.2027)
 Ab sofort KEINE neuen Videos ueber Metricool hochladen/einplanen. Florian laedt selbst hoch. Bereits geplante Posts: siehe WEEKLY_LOG (Entscheidung offen).
+
+## §26 Kanalanalyse (PDF von Florian, 01.01.2027) - Kernpunkte
+- YouTube: 29 Videos, 6 Abos; Shorts-Feed nur ~2 Aufrufe/Short; 68 % der Aufrufe ueber Kanalseite (eigene/Bekannte). Bestes: Christmas Machine (50 Aufrufe, 9 s von 15 s gesehen).
+- TikTok: fast 0 Ausspielung (Part 3/3: 0 Aufrufe nach 8 h). Verdacht: Upload ueber externes Tool (Metricool) oder Kontoeinschraenkung -> Kontostatus pruefen, Testvideo direkt in der App (Pip niest), 48 h nichts aendern.
+- Empfehlung: 4 Wochen nur 2 Serien "Pip wechselt die Farbe" + "Maple's Machines"; 3-4 Videos/Woche; erste Sekunde hell, grosses Gesicht, laufende Aktion; Ende loopt in den Anfang; Neugier-Titel ("Pip Sneezed... and Turned YELLOW?!"); nichts loeschen, erst nach 7 Tagen bewerten.
+- Marke vereinheitlichen (Kanalname, Handle, Tags). "Speziell fuer Kinder" einheitlich + rechtlich korrekt setzen.
+- TikTok: Text sitzt zu hoch -> Overlays tiefer (ca. y 420-520 statt 250), ausserhalb der TikTok-Bedienelemente.
+- Achtung "Machines": Kettenreaktionen/Physik sind unsere Schwachstelle -> nur einfache Ein-Schritt-Maschinen, klarer Gag.
