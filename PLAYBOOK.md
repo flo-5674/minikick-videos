@@ -280,7 +280,7 @@ Ergaenzung §23 (Video komplett angeschaut 01.01., Bildschirmaufnahme + Transkri
 - Modell-Preise bei OpenArt (01.01.): MAGI-2 30 s = 1.800 Cr., Wan 3.0 30 s 720p = 1.200 Cr. -> fuer uns zu teuer, Vivix W1 bleibt Standard (~5 Cr./s bei 720p).
 
 ## §25 Kein Metricool mehr (Florian 01.01.2027)
-Ab sofort KEINE neuen Videos ueber Metricool hochladen/einplanen. Florian laedt selbst hoch. Bereits geplante Posts: siehe WEEKLY_LOG (Entscheidung offen).
+Ab sofort KEINE neuen Videos ueber Metricool hochladen/einplanen. Florian laedt selbst hoch. Alle geplanten Posts am 01.01. als Entwurf geparkt. Upload-Plan beendet.
 
 ## §26 Kanalanalyse (PDF von Florian, 01.01.2027) - Kernpunkte
 - YouTube: 29 Videos, 6 Abos; Shorts-Feed nur ~2 Aufrufe/Short; 68 % der Aufrufe ueber Kanalseite (eigene/Bekannte). Bestes: Christmas Machine (50 Aufrufe, 9 s von 15 s gesehen).
