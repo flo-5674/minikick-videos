@@ -269,3 +269,12 @@ Ergaenzung §23 (Video komplett angeschaut 01.01., Bildschirmaufnahme + Transkri
 - YouTube bezahlt keinen massenproduzierten Template-Content -> eigene Figuren/Ideen (Maple & Co.), nichts nachbauen.
 - Lange Videos sind laut Video der sicherere Verdienstweg (kein 10-Mio-Shorts-Limit) -> Samstags-Zusammenschnitte beibehalten.
 - Produktionsstil des Videos: ein Gedanke pro Bild, grosse fette Schrift, Schnitt alle 3-5 s, Kapitel-Leiste unten, Hook = Gegenueberstellung (279 vs 1,5 Mio Views).
+
+## §24 Learnings aus Referenz 2 "How to Make Animated Kids Stories with AI" (01.01.2027)
+- Vorproduktion zuerst: Charakterblaetter + Location-Referenz im gleichen Stil, alle Figuren als Referenz taggen ("wer macht was").
+- Mehrere Einstellungen pro Generierung, dann im Schnitt verbinden. Continuity: Screenshots der letzten Einstellung als Referenz fuer die naechste (Reihenfolge, Pose, Requisiten-Zustand).
+- Crash-Zooms auf Beats (z. B. Schritte/Wecker) verstecken Fehler und bauen Spannung, Reveal aufheben.
+- Fehler im Schnitt loesen: spaeter in die Einstellung schneiden, wenn eine Hand den Fehler verdeckt.
+- Musik + Erzaehlrhythmus verbinden Einzelclips zu einem Film. Audiospuren ueberlappen, Fades gegen Knackser.
+- Wert fuer Zuschauer: Geschichte mit Botschaft (z. B. "anders sein ist nicht gefaehrlich").
+- Modell-Preise bei OpenArt (01.01.): MAGI-2 30 s = 1.800 Cr., Wan 3.0 30 s 720p = 1.200 Cr. -> fuer uns zu teuer, Vivix W1 bleibt Standard (~5 Cr./s bei 720p).
