@@ -289,3 +289,11 @@ Ab sofort KEINE neuen Videos ueber Metricool hochladen/einplanen. Florian laedt 
 - Marke vereinheitlichen (Kanalname, Handle, Tags). "Speziell fuer Kinder" einheitlich + rechtlich korrekt setzen.
 - TikTok: Text sitzt zu hoch -> Overlays tiefer (ca. y 420-520 statt 250), ausserhalb der TikTok-Bedienelemente.
 - Achtung "Machines": Kettenreaktionen/Physik sind unsere Schwachstelle -> nur einfache Ein-Schritt-Maschinen, klarer Gag.
+
+## §27 Learnings Referenz 3 "0 auf 100.000 Abos in 90 Tagen" (Karima / kaye creatives, 02.01.2027)
+- Eine "Kanal-Blase" festlegen (unsere: Maples gemuetliche Welt, kurze animierte Geschichten mit Twist) und INNERHALB davon Formate testen. Keine Themen-Wundertuete.
+- Fuer EINE konkrete Person machen: (1) groesster Frust, (2) Traumergebnis, (3) heimlicher Zweifel. Unser Zuschauer (Entwurf): Jugendliche/Erwachsene, abends muede vom Alltag; Frust: Feed voller Laerm/Stress; Traum: 30 s abschalten, schmunzeln, gutes Gefuehl; Zweifel: "Animation ist doch nur fuer Kinder".
+- Retention: keine Begruessung, Ergebnis/Gag zuerst; Fuellmaterial raus; nie denselben Gedanken zweimal; jeder Abschnitt endet mit einer offenen Frage/Bruecke zum naechsten.
+- Packaging: Titel = Worte, die der Zuschauer wirklich sucht/fuehlt. Thumbnail: kein Bildsalat, in <1 s verstaendlich, EIN Hauptmotiv + EIN unerwartetes Element (Neugier-Luecke), 2-4 grosse kontrastreiche Woerter, Titel nicht wiederholen.
+- Ausreisser-Ordner: Thumbnails aus der Nische mit >500k Aufrufen sammeln und deren Aufbau-Logik uebernehmen (nicht kopieren).
+- YouTube Studio "Testen und vergleichen": 2-3 Thumbnails/Titel je Video testen lassen.
