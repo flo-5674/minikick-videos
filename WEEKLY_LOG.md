@@ -106,3 +106,4 @@ Learning: Vivix haelt die Kamera nur statisch, solange die Figur nicht weit laeu
 - 01.01. 18:50: Florian: keine Videos mehr ueber Metricool hochladen.
 - 01.01. 18:55: Upload-Plan beendet (Florian). Alle 17 noch geplanten Metricool-Posts (02.-09.01., YT+TikTok) als Entwurf geparkt, nichts geht mehr automatisch raus. Aufraeum-Task nicht mehr vorhanden (in der App geloescht). Ab jetzt: fertige Videos an Florian, er laedt selbst hoch.
 - 01.01. 18:56: Florian hat Part 3/3 selbst direkt in TikTok eingeplant (Test: direkter Upload vs. Metricool). Morgen Aufrufe vergleichen (Metricool-Version: 0 Aufrufe nach 8 h).
+- 02.01. 10:05: Zusammenschnitt Between the Years Teil 1-3 hochkant (36 s, weiche Blenden) fuer Florians eigenen Upload: videos/newyear/Between_the_Years_Teil1-3.mp4
